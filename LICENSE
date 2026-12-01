@@ -1,0 +1,88 @@
+Sổ từ HSK 1–6
+Copyright © 2026 project-app-369. All rights reserved.
+
+==========================================================================
+TIẾNG VIỆT
+==========================================================================
+
+Trừ các thành phần của bên thứ ba nêu ở dưới, toàn bộ ứng dụng này thuộc
+quyền sở hữu của chủ sở hữu (project-app-369), bao gồm:
+
+  - mã nguồn: index.html, credits.html, sw.js, manifest.webmanifest, tools/;
+  - thiết kế giao diện, biểu tượng, ảnh chia sẻ và ảnh chụp màn hình
+    (icons/, og-image.png, apple-touch-icon.png, favicon.ico, screenshots/);
+  - phần biên soạn, sắp xếp và lựa chọn nội dung học trong words.json,
+    examples.json, extra.json và phần tiếng Việt trong chars.json.
+
+Không ai được sao chép, phân phối lại, sửa đổi, bán, cho thuê, hay dùng
+các phần trên để tạo sản phẩm khác khi chưa có sự đồng ý bằng văn bản của
+chủ sở hữu. Việc xem mã nguồn trên GitHub hoặc dùng trang web để học cá
+nhân không cấp thêm quyền nào khác.
+
+Thành phần của bên thứ ba
+-------------------------
+Các thư viện, dữ liệu và font của bên thứ ba vẫn theo giấy phép riêng của
+chúng, KHÔNG theo điều khoản "All rights reserved" ở trên. Danh sách đầy đủ
+(tên, phiên bản, giấy phép, nguồn, phần đã sửa) nằm trong
+THIRD_PARTY_NOTICES.md; mã nguồn và văn bản giấy phép gốc nằm trong
+third_party/. Tóm tắt:
+
+  - hanzi-writer.min.js ............ MIT
+  - strokes/*.json ................. Arphic Public License
+  - fonts/ukai-hsk.woff2 ........... Arphic Public License
+  - fonts/wenkai-fill.woff2 ........ SIL Open Font License 1.1
+  - fonts/be-vietnam-pro-*.woff2,
+    fonts/bvp-pinyin-*.woff2 ....... SIL Open Font License 1.1
+  - chars.json: các trường lấy từ Make Me a Hanzi (en, r, d, t, se, ph, py
+    và trường py của comps) theo GNU LGPL phiên bản 3 trở lên; âm Hán Việt
+    lấy từ Unihan theo Unicode License v3.
+
+Người nhận các file trên được hưởng đầy đủ quyền mà giấy phép tương ứng
+cho phép, kể cả khi chúng được phân phối kèm ứng dụng.
+
+==========================================================================
+ENGLISH
+==========================================================================
+
+Except for the third-party components listed below, this application is
+the property of its owner (project-app-369), including:
+
+  - the source code: index.html, credits.html, sw.js, manifest.webmanifest,
+    tools/;
+  - the user-interface design, icons, share image and screenshots
+    (icons/, og-image.png, apple-touch-icon.png, favicon.ico, screenshots/);
+  - the compilation, selection and arrangement of the study content in
+    words.json, examples.json, extra.json and the Vietnamese text in
+    chars.json.
+
+No part listed above may be copied, redistributed, modified, sold, rented
+or used to build another product without the owner's prior written
+permission. Viewing the source on GitHub or using the website for personal
+study grants no further rights.
+
+Third-party components
+----------------------
+Third-party libraries, data and fonts remain under their own licenses and
+are NOT covered by the "All rights reserved" terms above. The full list
+(name, version, license, source, modifications) is in
+THIRD_PARTY_NOTICES.md; original sources and license texts are in
+third_party/. Summary:
+
+  - hanzi-writer.min.js ............ MIT
+  - strokes/*.json ................. Arphic Public License
+  - fonts/ukai-hsk.woff2 ........... Arphic Public License
+  - fonts/wenkai-fill.woff2 ........ SIL Open Font License 1.1
+  - fonts/be-vietnam-pro-*.woff2,
+    fonts/bvp-pinyin-*.woff2 ....... SIL Open Font License 1.1
+  - chars.json: fields taken from Make Me a Hanzi (en, r, d, t, se, ph, py
+    and the py field of comps) under the GNU LGPL version 3 or later;
+    Sino-Vietnamese readings from Unihan under the Unicode License v3.
+
+Recipients of these files get every right their respective licenses grant,
+including when they are distributed together with this application.
+
+THIS APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+HSK is a trademark of its owner. This application is not affiliated with,
+endorsed by or sponsored by Hanban, the Center for Language Education and
+Cooperation (CLEC) or Chinese Testing International (CTI).

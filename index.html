@@ -252,6 +252,7 @@ footer{max-width:none;margin:0 auto;padding-block:8px 28px;padding-left:max(16px
 .tip{background:var(--seal-soft)}
 .thm{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center;padding:0;flex:none}
 .thm svg{width:19px;height:19px}
+.thm.info{color:var(--ink);text-decoration:none}
 .inst{height:38px;border-radius:19px;border:1px solid var(--inkbtn,#1d1b18);background:var(--inkbtn,#1d1b18);color:var(--onink,#f6f5f1);display:inline-flex;align-items:center;gap:6px;padding:0 14px;font:600 14px/1 inherit;font-family:inherit;cursor:pointer;flex:none;white-space:nowrap}
 .inst svg{width:17px;height:17px}
 .inst[hidden]{display:none!important}
@@ -460,6 +461,7 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,trans
       <button data-mode="review" data-i="卡" aria-pressed="false">Ôn thẻ</button>
     </div>
     <button class="inst" id="inst" hidden aria-label="Cài ứng dụng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Cài app</span></button>
+    <a class="thm info" href="credits.html" aria-label="Ghi công và giấy phép" title="Ghi công và giấy phép"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5h.01"/></svg></a>
     <button class="thm" id="thm" aria-label="Đổi sáng / tối"></button>
   </div>
   <div class="filters">
@@ -483,7 +485,7 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,trans
   </div>
   <div id="review" class="review" hidden></div>
 </main>
-<footer>Dữ liệu từ vựng, liên từ, 214 bộ thủ và câu cửa miệng lấy từ các file của bạn. Bộ thủ, cấu tạo chữ và nét viết: Make Me a Hanzi / Hanzi Writer (Arphic PL). Âm Hán Việt: Unihan kèm bổ sung, nên tham khảo. Phần đánh dấu <span class="src gen">✦ Gợi ý</span> là nội dung do AI tạo, hãy đối chiếu khi cần.</footer>
+<footer>Bộ thủ, cấu tạo chữ và nét viết: Make Me a Hanzi / Hanzi Writer (Arphic PL). Âm Hán Việt: Unihan kèm bổ sung, nên tham khảo. Phần đánh dấu <span class="src gen">✦ Gợi ý</span> là nội dung do AI tạo, hãy đối chiếu khi cần. <a href="credits.html">Ghi công và giấy phép</a> · Không liên kết với Hanban/CLEC hay CTI.</footer>
 
 <script src="hanzi-writer.min.js"></script>
 <script>
@@ -1275,6 +1277,7 @@ async function boot(){
   if (!byId(S.sel)) S.sel = filtered[0] && filtered[0][0];
   renderSheet();
   const m0 = store.get('hsk.mode', 'learn'); if (m0 !== 'learn' && (SEC[m0] || m0 === 'review')) setMode(m0);
+  placeModeInd(); if (document.fonts) document.fonts.ready.then(placeModeInd);
   initClaude();
 }
 async function initClaude(){

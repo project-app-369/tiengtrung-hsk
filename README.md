@@ -7,8 +7,11 @@ Sổ từ học trọn bộ 5.002 từ vựng HSK 1–6. Mỗi từ có pinyin, 
 Trang: https://project-app-369.github.io/tiengtrung-hsk/
 
 - `index.html`: ứng dụng
+- `credits.html`: trang ghi công và giấy phép
 - `words.json`, `chars.json`, `extra.json`, `examples.json`: dữ liệu
 - `strokes/`: dữ liệu nét chữ (từ hanzi-writer-data)
+- `third_party/`: mã nguồn, dữ liệu và font gốc của bên thứ ba kèm giấy phép
+- `tools/`: script tạo lại font chữ Hán rút gọn
 - `manifest.webmanifest`, `sw.js`, `icons/`, `og-image.png`: cài đặt PWA, chạy offline, biểu tượng và ảnh chia sẻ
 
 Nguồn dữ liệu chữ: Make Me a Hanzi, hanzi-writer-data, Unihan.
@@ -17,3 +20,9 @@ Nguồn dữ liệu chữ: Make Me a Hanzi, hanzi-writer-data, Unihan.
 Font được nhúng sẵn trong `fonts/`, hiển thị giống nhau trên mọi thiết bị:
 - Chữ Hán: AR PL UKai (kiểu chữ Khải/KaiTi, Arphic Public License), rút gọn còn các chữ dùng trong sổ; vài bộ kiện hiếm lấy từ LXGW WenKai (OFL).
 - Tiếng Việt và pinyin: Be Vietnam Pro (OFL), bổ sung dấu thanh pinyin ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ.
+
+## Giấy phép
+Mã nguồn, thiết kế và phần biên soạn nội dung: © 2026 project-app-369, bảo lưu mọi quyền (xem [LICENSE](LICENSE)).
+Thư viện, dữ liệu và font của bên thứ ba theo giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md); bản gốc và văn bản giấy phép nằm trong [third_party/](third_party/).
+
+Ứng dụng không liên kết với Hanban/CLEC hay Chinese Testing International (CTI).
