@@ -26,6 +26,13 @@ Commit `bddc96d41bef78427ed0e034e9f7e31d71fd1b92`, https://github.com/skishore/m
 - `dictionary.txt`: dữ liệu gốc, chưa sửa. `../chars.json` lấy từ đây các trường `en`, `r`, `d`, `t`, `se`, `ph`, `py` (và `py` trong `comps`).
 - `graphics.txt` (30 MB) không lưu ở đây vì app không dùng trực tiếp; nét chữ đến từ hanzi-writer-data, vốn được tạo từ chính file này.
 
+## pypinyin/ — pypinyin 0.55.0 và phrase-pinyin-data 0.20.1 (MIT)
+
+- `LICENSE-pypinyin.txt`: https://github.com/mozillazg/python-pinyin
+- `LICENSE-phrase-pinyin-data.txt`, `phrase-pinyin-data-pinyin.txt`: https://github.com/mozillazg/phrase-pinyin-data (bộ từ mặc định của pypinyin)
+
+Dùng lúc dựng app để tạo pinyin cho cấp Nâng cao (`tools/nangcao/build.py`); app không tải thư viện này khi chạy.
+
 ## unihan/ — Unihan, Unicode 15.1.0 (Unicode License v3)
 
 - `Unihan_Readings.txt.bz2`: dữ liệu gốc, có trường `kVietnamese` (âm Hán Việt). Lấy từ gói Ubuntu `unicode-data 15.1.0-1`, bản sao của https://www.unicode.org/Public/15.1.0/ucd/Unihan.zip

@@ -212,7 +212,7 @@ section.blk h3{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-sp
 .grade .g0{color:var(--seal)}.grade .g1{color:var(--gold)}.grade .g2{color:var(--jade)}
 .grade small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .levels{display:grid;gap:8px;margin-top:18px}
-.lrow{display:grid;grid-template-columns:56px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13px}
+.lrow{display:grid;grid-template-columns:72px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13px}
 .track{height:10px;border-radius:5px;background:var(--line);overflow:hidden;display:flex}
 .track i{display:block;height:100%}
 .track .a{background:var(--jade)}.track .b{background:var(--gold)}
@@ -730,7 +730,7 @@ function renderSheet(){
     <div class="top">
       <div class="big" lang="zh-CN">${esc(w[2])}</div>
       <div class="ident">
-        <div class="tags"><span class="tag">HSK ${w[1]}</span><span class="tag j">${chars.length} chữ</span><span class="tag j">${st==='new'?'Chưa học':st==='known'?'Đã thuộc':'Đang học'}</span></div>
+        <div class="tags"><span class="tag">${LVN(w[1])}</span><span class="tag j">${chars.length} chữ</span><span class="tag j">${st==='new'?'Chưa học':st==='known'?'Đã thuộc':'Đang học'}</span></div>
         <div class="pyline">${pyColored}</div>
         ${w[4] ? `<div class="hv">Hán Việt: <b>${esc(w[4])}</b></div>` : ''}
         <div class="mean">${esc(w[5])}</div>
@@ -746,7 +746,7 @@ function renderSheet(){
       <p class="note">Nét màu đỏ trong ô là phần bộ thủ. “Luyện viết” để tự vẽ từng nét bằng chuột hoặc ngón tay. Từ nhiều chữ: bấm từng chữ ở hàng trên (hoặc phím ← →) để chuyển.</p></section>
 
     <section class="blk"><h3>Ví dụ</h3>
-      <div><div style="margin-bottom:4px"><span class="src file">Từ file của bạn</span></div>${exHTML({zh:w[6],py:w[7],vi:w[8]}, 1, {word:w[2]})}</div>
+      <div><div style="margin-bottom:4px"><span class="src file">${w[1] === 7 ? 'Câu trong sổ từ' : 'Từ file của bạn'}</span></div>${exHTML({zh:w[6],py:w[7],vi:w[8]}, 1, {word:w[2]})}</div>
       <div id="gex"></div>
     </section>
 
@@ -896,8 +896,9 @@ document.addEventListener('click', e => {
 let qT = null;
 $('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { if (SEC[S.mode]){ SEC[S.mode].q = e.target.value; renderSecList(); const f = secFiltered(S.mode)[0]; if (f && !matchMedia('(max-width:760px)').matches) selectSec(f.id); return; } S.q = e.target.value; applyFilter(); if (S.mode === 'learn' && filtered[0] && !matchMedia('(max-width:760px)').matches) select(filtered[0][0]); }, 160); });
 chooser($('#st'), { label:'Trạng thái', options:[['all','Mọi trạng thái'],['new','Chưa học'],['learning','Đang học'],['known','Đã thuộc']], value:() => S.st || 'all', onChange:v => { S.st = v; applyFilter(); } });
+const LVN = l => l === 7 ? 'Nâng cao' : 'HSK ' + l;
 function renderLevels(){
-  chooser($('#levels'), { label:'Cấp', options:['Tất cả',1,2,3,4,5,6].map((l, i) => [i, i ? 'HSK ' + l : l]), value:() => S.level, onChange:v => levelPick(v) });
+  chooser($('#levels'), { label:'Cấp', options:['Tất cả',1,2,3,4,5,6,7].map((l, i) => [i, i ? LVN(l) : l]), value:() => S.level, onChange:v => levelPick(v) });
 }
 function levelPick(v){ const b = {dataset:{lv:v}}; S.level = +b.dataset.lv; store.set('hsk.level', S.level); renderLevels(); applyFilter(); if (S.mode === 'review') renderReview(); else if (filtered[0] && !matchMedia('(max-width:760px)').matches) select(filtered[0][0]); }
 const PH = { learn:'Tìm chữ Hán, pinyin (không dấu cũng được), Hán Việt hoặc nghĩa…', lien:'Tìm liên từ theo chữ Hán, pinyin hoặc nghĩa…', bothu:'Tìm bộ thủ theo tên (thủy, mộc…), số thứ tự hoặc gõ một chữ Hán…', cau:'Tìm câu theo chữ Hán, pinyin hoặc nghĩa…', luong:'Tìm lượng từ theo chữ Hán, pinyin hoặc nghĩa…' };
@@ -1001,7 +1002,7 @@ function renderSecSheet(){
     ${syls.length && syls.length <= 8 ? `<section class="blk"><h3>Cách đọc</h3><div class="pron">${syls.map((s, i) => { const tips = pronGuide(s); return `<div class="syl"><div class="s t${s.tone}">${esc(s.text)}<small>${esc(chars[i] || '')}</small></div><ul><li>${TONE_VI[s.tone]}</li>${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`; }).join('')}</div></section>` : ''}
     <section class="blk"><h3>Ví dụ</h3>
       ${EXS[it.id] ? `<div style="margin-bottom:4px"><span class="src gen">✦ Ví dụ bổ sung</span></div>` + EXS[it.id].map((e, i) => exHTML({zh:e[0], py:e[1], vi:e[2]}, i+1, {word: it.zh.split(/\.{2,}|…+|\//)[0].replace(/^[.…\s]+/, '')})).join('') : ''}
-      ${matches.length ? `<div style="margin:12px 0 4px"><span class="src file">Câu trong sổ từ HSK của bạn</span></div>` + matches.map((x, i) => `<div class="ex"><span class="n">${(EXS[it.id] || []).length + i + 1}</span><div><div class="row"><button class="icon" data-say="${esc(x.w[6])}" aria-label="Nghe câu ví dụ">${ICON.play}</button><div style="min-width:0"><div class="zh">${hlParts(x.w[6], x.parts)}</div><div class="py">${esc(x.w[7])}</div><div class="vi">${esc(x.w[8])}</div><div class="note" style="margin:2px 0 0">Ví dụ của từ <a href="#" data-goword="${x.w[0]}">${esc(x.w[2])}</a> (HSK ${x.w[1]})</div></div></div></div></div>`).join('') : ''}
+      ${matches.length ? `<div style="margin:12px 0 4px"><span class="src file">Câu trong sổ từ HSK của bạn</span></div>` + matches.map((x, i) => `<div class="ex"><span class="n">${(EXS[it.id] || []).length + i + 1}</span><div><div class="row"><button class="icon" data-say="${esc(x.w[6])}" aria-label="Nghe câu ví dụ">${ICON.play}</button><div style="min-width:0"><div class="zh">${hlParts(x.w[6], x.parts)}</div><div class="py">${esc(x.w[7])}</div><div class="vi">${esc(x.w[8])}</div><div class="note" style="margin:2px 0 0">Ví dụ của từ <a href="#" data-goword="${x.w[0]}">${esc(x.w[2])}</a> (${LVN(x.w[1])})</div></div></div></div></div>`).join('') : ''}
       <div id="sgex"></div>
     </section>`;
   if (!EXS[it.id]) renderSecGen(it, matches.length);
@@ -1097,7 +1098,7 @@ function renderReview(){
   buildQueue();
   const pool = WORDS.filter(w => !S.level || w[1] === S.level);
   const known = pool.filter(w => status(w[0]) === 'known').length, learning = pool.filter(w => status(w[0]) === 'learning').length;
-  const lv = [1,2,3,4,5,6].map(l => { const p = WORDS.filter(w => w[1] === l); const k = p.filter(w => status(w[0]) === 'known').length, g = p.filter(w => status(w[0]) === 'learning').length; return `<div class="lrow"><span>HSK ${l}</span><div class="track" role="img" aria-label="HSK ${l}: ${k} đã thuộc, ${g} đang học, tổng ${p.length}"><i class="a" style="width:${k/p.length*100}%"></i><i class="b" style="width:${g/p.length*100}%"></i></div><span>${k + g}/${p.length}</span></div>`; }).join('');
+  const lv = [1,2,3,4,5,6,7].map(l => { const p = WORDS.filter(w => w[1] === l); const k = p.filter(w => status(w[0]) === 'known').length, g = p.filter(w => status(w[0]) === 'learning').length; return `<div class="lrow"><span>${LVN(l)}</span><div class="track" role="img" aria-label="${LVN(l)}: ${k} đã thuộc, ${g} đang học, tổng ${p.length}"><i class="a" style="width:${k/p.length*100}%"></i><i class="b" style="width:${g/p.length*100}%"></i></div><span>${k + g}/${p.length}</span></div>`; }).join('');
   $('#review').innerHTML = `
     <div class="stats">
       <div class="stat"><b>${R.queue.length}</b><span>thẻ cần ôn hôm nay</span></div>
@@ -1120,11 +1121,11 @@ function nextCard(){
 function drawCard(){
   const box = $('#cardwrap'); if (!box) return;
   const w = R.cur;
-  if (!w){ box.innerHTML = `<div class="card"><div style="font-size:20px;font-weight:600">Hôm nay đã ôn xong ${S.level ? 'HSK ' + S.level : ''}</div><p class="note">Tăng số từ mới mỗi ngày hoặc chọn cấp khác để học tiếp.</p></div>`; return; }
+  if (!w){ box.innerHTML = `<div class="card"><div style="font-size:20px;font-weight:600">Hôm nay đã ôn xong ${S.level ? LVN(S.level) : ''}</div><p class="note">Tăng số từ mới mỗi ngày hoặc chọn cấp khác để học tiếp.</p></div>`; return; }
   const front = R.dir === 'vi' ? `<div class="front vi">${esc(w[5])}</div>` : R.dir === 'audio' ? `<button class="btn pri" data-say="${esc(w[2])}">${ICON.play} Nghe lại</button>` : `<div class="front">${esc(w[2])}</div>`;
   box.innerHTML = `<div class="card${R.flipped ? ' back' : ''}" id="card" tabindex="0" aria-label="Thẻ học: chạm để lật, vuốt phải nếu nhớ, vuốt trái nếu chưa nhớ"><span class="swl no">Chưa nhớ</span><span class="swl ok">Nhớ rồi</span>${front}
     ${R.flipped ? `<div class="ans">${R.dir !== 'zh' ? `<div class="zh" style="font-size:56px">${esc(w[2])}</div>` : ''}<div class="pyline">${esc(w[3])}</div>${w[4] ? `<div class="hv">Hán Việt: <b>${esc(w[4])}</b></div>` : ''}${R.dir !== 'vi' ? `<div class="mean">${esc(w[5])}</div>` : ''}<div class="zh" style="font-size:17px;margin-top:6px">${hl(w[6], w[2])}</div><div class="note" style="margin:0">${esc(w[8])}</div>
-      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>` : `<span class="note fliphint">Chạm vào thẻ để lật · HSK ${w[1]}</span>`}
+      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>` : `<span class="note fliphint">Chạm vào thẻ để lật · ${LVN(w[1])}</span>`}
   </div>
   ${R.flipped ? `<div class="grade"><button class="g0" data-g="0">Chưa nhớ<small>phím 1</small></button><button class="g1" data-g="1">Hơi khó<small>phím 2</small></button><button class="g2" data-g="2">Nhớ rồi<small>phím 3</small></button></div>` : ''}`;
   if (R.dir === 'audio' && !R.flipped) speak(w[2]);
@@ -1270,7 +1271,7 @@ async function boot(){
     EXTRA = x; WORDS = w; try { EXS = await fetch('examples.json').then(r => r.json()); } catch { EXS = {}; } CH = c.chars; RAD = c.radicals; COMP = c.comps; SYL = new Set(c.syl);
     for (const x of WORDS) x._py = pyKey(x[3]);
   } catch (e) { $('#sheet').innerHTML = '<div class="empty err">Không tải được dữ liệu từ vựng. Hãy tải lại trang.</div>'; return; }
-  const cnt = `${WORDS.length.toLocaleString('vi-VN')} từ · HSK 1–6`;
+  const n7 = WORDS.filter(w => w[1] === 7).length, cnt = `${(WORDS.length - n7).toLocaleString('vi-VN')} từ HSK 1–6` + (n7 ? ` · ${n7.toLocaleString('vi-VN')} nâng cao` : '');
   $('#count').textContent = cnt; $('#count').dataset.base = cnt;
   renderLevels(); applyFilter();
   if (!byId(S.sel)) S.sel = filtered[0] && filtered[0][0];

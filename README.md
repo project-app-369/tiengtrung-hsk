@@ -2,7 +2,7 @@
 
 Học từ vựng HSK 1–6 mỗi ngày.
 
-Hanzi Daily giúp bạn học trọn bộ 5.002 từ vựng HSK 1–6. Mỗi từ có pinyin, âm Hán Việt, nghĩa tiếng Việt, bộ thủ và cách tách chữ, nét viết động, phát âm, và 3 câu ví dụ. Có thêm các phần Liên từ, Bộ thủ (214), Câu cửa miệng và Lượng từ, cùng chế độ ôn thẻ.
+Hanzi Daily giúp bạn học trọn bộ 5.002 từ vựng HSK 1–6. Mỗi từ có pinyin, âm Hán Việt, nghĩa tiếng Việt, bộ thủ và cách tách chữ, nét viết động, phát âm, và 3 câu ví dụ. Có thêm cấp Nâng cao (965 từ xuất hiện trong app nhưng ngoài danh sách HSK 1–6), các phần Liên từ, Bộ thủ (214), Câu cửa miệng và Lượng từ, cùng chế độ ôn thẻ.
 
 Đây là trang tĩnh, không cần đăng nhập. Tiến độ học được lưu trong trình duyệt của bạn. Có thể cài như ứng dụng (PWA) trên điện thoại và máy tính, dùng được khi mất mạng sau lần mở đầu tiên.
 
