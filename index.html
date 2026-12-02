@@ -155,6 +155,23 @@ main{max-width:none;margin:0 auto;padding-block:16px;padding-left:max(16px,env(s
 .btn.pri{background:var(--jade);border-color:var(--jade);color:var(--sheet)}
 .btn[disabled]{opacity:.55;cursor:default}
 .btn svg{width:16px;height:16px}
+.btn.on{background:var(--jade-soft);border-color:var(--jade);color:var(--jade);font-weight:600}
+.pop .pop-list .pop-new{display:flex;gap:6px;padding:6px 6px 4px;border-top:1px solid var(--line);margin-top:4px}
+.pop .pop-list .pop-new input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--paper);color:var(--ink);font:inherit;font-size:14px}
+.pop .pop-list .pop-new button{background:var(--inkbtn);color:var(--onink);justify-content:center;padding:7px 12px}
+.pop .pop-list .pop-new button:hover{background:var(--inkbtn)}
+.pop .pop-list .pop-empty{padding:8px 12px;font-size:13px;color:var(--muted)}
+.pop .pop-list button small{color:var(--muted);font-weight:400;margin-left:auto}
+.mylists{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.mylists h3{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600}
+.lrow2{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);margin-bottom:8px}
+.lrow2 .nm{flex:1 1 140px;min-width:0;font-weight:600;overflow-wrap:anywhere}
+.lrow2 .nm small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.lrow2 input{flex:1 1 160px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--paper);color:var(--ink);font:inherit;font-size:14px}
+.lrow2 .btn{padding:6px 10px;font-size:13px}
+.lrow2 .btn.warn{color:var(--seal);border-color:var(--seal)}
+.newlist{display:flex;gap:8px;margin-top:4px}
+.newlist input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--sheet);color:var(--ink);font:inherit;font-size:14px}
 .t1{color:var(--t1)}.t2{color:var(--t2)}.t3{color:var(--t3)}.t4{color:var(--t4)}.t0{color:var(--t0)}
 section.blk{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
 section.blk h3{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -496,6 +513,7 @@ const ICON = {
   play:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>',
   slow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
   spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>',
+  list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
   back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>'
 };
 const store = {
@@ -508,6 +526,7 @@ let WORDS = [], CH = {}, RAD = {}, COMP = {}, SYL = new Set();
 const S = { level: store.get('hsk.level', 0), q:'', st:'all', sel: store.get('hsk.sel', null), shown:120, mode:'learn' };
 let filtered = [];
 let PROG = store.get('hsk.prog', {});   // id -> [box 0..5, dueDay]
+let LISTS = store.get('hsk.lists', []);  // [{id, name, ids:[]}]
 let GEN = store.get('hsk.gen', {});     // id -> {tip, ex:[{zh,py,vi}]}
 let dbRef = null, progDoc = null, sampleFn = null, ttsCap = null;
 const today = () => Math.floor(Date.now() / 86400000);
@@ -663,6 +682,17 @@ function saveProg(){
   clearTimeout(saveT);
   saveT = setTimeout(() => { if (progDoc) progDoc.set({p: PROG, at: Date.now()}).catch(()=>{}); }, 1500);
 }
+function setStatus(id, st){
+  if (st === 'new') delete PROG[id];
+  else if (st === 'known') PROG[id] = [4, today() + 16];
+  else PROG[id] = [1, today() + 1];
+  saveProg();
+}
+function saveLists(){ store.set('hsk.lists', LISTS); }
+function listById(id){ return LISTS.find(l => l.id === id); }
+function newList(name){ name = (name || '').trim().slice(0, 60); if (!name) return null; const l = {id: 'l' + Date.now().toString(36), name, ids: []}; LISTS.push(l); saveLists(); refreshStChooser(); return l; }
+function stOptions(){ return [['all','Mọi trạng thái'],['new','Chưa học'],['learning','Đang học'],['known','Đã thuộc']].concat(LISTS.map(l => ['L:' + l.id, 'Danh sách: ' + l.name])); }
+function refreshStChooser(){ const el = $('#st'); if (el && el._cfg){ el._cfg.options = stOptions(); if (S.st.startsWith('L:') && !listById(S.st.slice(2))) S.st = 'all'; chooser(el, el._cfg); } }
 function grade(id, g){
   const p = PROG[id] || [0, today()];
   let box = p[0];
@@ -676,8 +706,9 @@ function grade(id, g){
 function applyFilter(){
   const q = S.q.trim(), qs = strip(q), qp = pyKey(q), hasHan = [...q].some(isHan);
   filtered = WORDS.filter(w => {
-    if (S.level && w[1] !== S.level) return false;
-    if (S.st !== 'all' && status(w[0]) !== S.st) return false;
+    if (S.level && w[1] !== S.level && !S.st.startsWith('L:')) return false;
+    if (S.st.startsWith('L:')){ const l = listById(S.st.slice(2)); if (!l || !l.ids.includes(w[0])) return false; }
+    else if (S.st !== 'all' && status(w[0]) !== S.st) return false;
     if (!q) return true;
     if (hasHan) return w[2].includes(q) || w[6].includes(q);
     return (qp && w._py.includes(qp)) || strip(w[5]).includes(qs) || (w[4] && strip(w[4]).includes(qs));
@@ -737,7 +768,9 @@ function renderSheet(){
         <div class="btns">
           <button class="btn pri" data-say="${esc(w[2])}">${ICON.play} Nghe</button>
           <button class="btn" data-say="${esc(w[2])}" data-slow="1">${ICON.slow} Nghe chậm</button>
-          <button class="btn" id="mark">${st==='known' ? 'Bỏ đánh dấu thuộc' : 'Đánh dấu đã thuộc'}</button>
+          <button class="btn${st==='learning' ? ' on' : ''}" data-setst="learning" aria-pressed="${st==='learning'}">Đang học</button>
+          <button class="btn${st==='known' ? ' on' : ''}" data-setst="known" aria-pressed="${st==='known'}">Đã thuộc</button>
+          <button class="btn${LISTS.some(l => l.ids.includes(w[0])) ? ' on' : ''}" id="addlist" aria-haspopup="dialog">${ICON.list} ${LISTS.some(l => l.ids.includes(w[0])) ? 'Đã lưu' : 'Lưu vào danh sách'}</button>
         </div>
       </div>
     </div>
@@ -891,11 +924,12 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-back="sec"]')){ $('#sec').classList.remove('detail'); return; }
   const gw = e.target.closest('[data-goword]'); if (gw){ e.preventDefault(); goWord(gw.dataset.goword); return; }
   if (e.target.closest('[data-secgen]')){ const it = (SECDATA[S.mode] || []).find(x => x.id === SEC[S.mode].sel); if (it) genSec(it); return; }
-  if (e.target.closest('#mark')){ const id = S.sel; if (status(id) === 'known') delete PROG[id]; else PROG[id] = [4, today() + 16]; saveProg(); renderSheet(); renderList(); return; }
+  const ss = e.target.closest('[data-setst]'); if (ss){ const id = S.sel, v = ss.dataset.setst; setStatus(id, status(id) === v ? 'new' : v); renderSheet(); renderList(); return; }
+  const al = e.target.closest('#addlist'); if (al){ e.stopImmediatePropagation(); listPop(al, S.sel); return; }
 });
 let qT = null;
 $('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { if (SEC[S.mode]){ SEC[S.mode].q = e.target.value; renderSecList(); const f = secFiltered(S.mode)[0]; if (f && !matchMedia('(max-width:760px)').matches) selectSec(f.id); return; } S.q = e.target.value; applyFilter(); if (S.mode === 'learn' && filtered[0] && !matchMedia('(max-width:760px)').matches) select(filtered[0][0]); }, 160); });
-chooser($('#st'), { label:'Trạng thái', options:[['all','Mọi trạng thái'],['new','Chưa học'],['learning','Đang học'],['known','Đã thuộc']], value:() => S.st || 'all', onChange:v => { S.st = v; applyFilter(); } });
+chooser($('#st'), { label:'Trạng thái', options:stOptions(), value:() => S.st || 'all', onChange:v => { S.st = v; applyFilter(); } });
 const LVN = l => l === 7 ? 'Nâng cao' : 'HSK ' + l;
 function renderLevels(){
   chooser($('#levels'), { label:'Cấp', options:['Tất cả',1,2,3,4,5,6,7].map((l, i) => [i, i ? LVN(l) : l]), value:() => S.level, onChange:v => levelPick(v) });
@@ -1084,8 +1118,19 @@ function goWord(id){
 
 
 // ---------- review (flashcards, spaced repetition) ----------
-let R = { queue: [], cur: null, flipped: false, dir: store.get('hsk.dir', 'zh'), newPerDay: store.get('hsk.newPerDay', 20) };
+let R = { queue: [], cur: null, flipped: false, dir: store.get('hsk.dir', 'zh'), newPerDay: store.get('hsk.newPerDay', 20), src: store.get('hsk.src', 'srs'), done: 0 };
+function shuffle(a){ for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function srcLabel(v){ const o = srcOptions().find(o => o[0] === v); return o ? o[1] : ''; }
+function srcOptions(){ return [['srs','Lịch ôn hôm nay'],['learning','Đang học'],['known','Đã thuộc'],['both','Đang học + Đã thuộc']].concat(LISTS.map(l => ['L:' + l.id, l.name])); }
 function buildQueue(){
+  if (R.src.startsWith('L:') && !listById(R.src.slice(2))) R.src = 'srs';
+  R.done = 0;
+  if (R.src !== 'srs'){
+    let pool;
+    if (R.src.startsWith('L:')){ const ids = new Set(listById(R.src.slice(2)).ids); pool = WORDS.filter(w => ids.has(w[0])); }
+    else pool = WORDS.filter(w => (!S.level || w[1] === S.level) && (R.src === 'both' ? status(w[0]) !== 'new' : status(w[0]) === R.src));
+    R.queue = shuffle(pool); R.total = pool.length; return;
+  }
   const pool = WORDS.filter(w => !S.level || w[1] === S.level);
   const t = today();
   const due = pool.filter(w => PROG[w[0]] && PROG[w[0]][1] <= t).sort((a,b) => PROG[a[0]][1] - PROG[b[0]][1]);
@@ -1106,25 +1151,63 @@ function renderReview(){
       <div class="stat"><b>${pool.length - known - learning}</b><span>chưa học</span></div>
     </div>
     <div class="opts"><div class="optrow"><span class="optlab">Mặt trước</span><div class="cho" id="dir" role="group" aria-label="Mặt trước"></div></div>
-      <div class="optrow"><span class="optlab">Từ mới mỗi ngày</span><div class="cho" id="npd" role="group" aria-label="Từ mới mỗi ngày"></div></div></div>
+      <div class="optrow"><span class="optlab">Ôn từ</span><div class="cho" id="src" role="group" aria-label="Nguồn thẻ"></div></div>
+      ${R.src === 'srs' ? '<div class="optrow"><span class="optlab">Từ mới mỗi ngày</span><div class="cho" id="npd" role="group" aria-label="Từ mới mỗi ngày"></div></div>' : ''}</div>
     <div id="cardwrap"></div>
     <div class="levels">${lv}</div>
-    <p class="note">Thẻ “Chưa nhớ” sẽ quay lại ngay trong buổi này; “Hơi khó” ôn lại sau 1 ngày; “Nhớ rồi” giãn dần 1 → 3 → 7 → 16 → 35 ngày. Từ ôn tới mức 16 ngày được tính là đã thuộc.</p>`;
+    <p class="note">Thẻ “Chưa nhớ” sẽ quay lại ngay trong buổi này; “Hơi khó” ôn lại sau 1 ngày; “Nhớ rồi” giãn dần 1 → 3 → 7 → 16 → 35 ngày. Từ ôn tới mức 16 ngày được tính là đã thuộc.</p>
+    <div class="mylists" id="mylists"></div>`;
   chooser($('#dir'), { label:'Mặt trước', options:[['zh','Chữ Hán'],['vi','Nghĩa tiếng Việt'],['audio','Chỉ nghe']], value:() => R.dir, onChange:v => { R.dir = v; store.set('hsk.dir', R.dir); nextCard(); } });
-  chooser($('#npd'), { label:'Từ mới', options:[10,20,30,50,100].map(n => [n, String(n)]), value:() => R.newPerDay, onChange:v => { R.newPerDay = +v; store.set('hsk.newPerDay', R.newPerDay); renderReview(); } });
+  chooser($('#src'), { label:'Ôn từ', options:srcOptions(), value:() => R.src, onChange:v => { R.src = v; store.set('hsk.src', v); renderReview(); } });
+  renderMyLists();
+  if ($('#npd')) chooser($('#npd'), { label:'Từ mới', options:[10,20,30,50,100].map(n => [n, String(n)]), value:() => R.newPerDay, onChange:v => { R.newPerDay = +v; store.set('hsk.newPerDay', R.newPerDay); renderReview(); } });
   nextCard();
 }
+function renderMyLists(edit){
+  const box = $('#mylists'); if (!box) return;
+  box.innerHTML = `<h3>Danh sách của tôi</h3>` + LISTS.map(l => edit === l.id
+    ? `<form class="lrow2" data-ren="${l.id}"><input name="n" maxlength="60" value="${esc(l.name)}" aria-label="Tên danh sách"><button class="btn pri" type="submit">Lưu</button><button class="btn" type="button" data-lcancel="1">Hủy</button></form>`
+    : `<div class="lrow2"><span class="nm">${esc(l.name)}<small>${l.ids.length} từ</small></span><button class="btn" data-lview="${l.id}">Xem</button><button class="btn" data-lrev="${l.id}">Ôn</button><button class="btn" data-ledit="${l.id}">Đổi tên</button><button class="btn" data-ldel="${l.id}">Xóa</button></div>`).join('') +
+    `${LISTS.length ? '' : '<p class="note">Tạo danh sách để gom những từ muốn xem lại. Trên trang từ, bấm “Lưu vào danh sách”.</p>'}<form class="newlist" id="newlist"><input name="n" maxlength="60" placeholder="Tên danh sách mới" aria-label="Tên danh sách mới" autocomplete="off"><button class="btn pri" type="submit">Tạo danh sách</button></form>`;
+  const f = box.querySelector('[data-ren]'); if (f){ const i = f.querySelector('input'); i.focus(); i.select(); }
+}
+$('#review').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, n = f.n && f.n.value.trim();
+  if (f.id === 'newlist'){ if (newList(n)) renderReview(); return; }
+  if (f.dataset.ren){ const l = listById(f.dataset.ren); if (l && n){ l.name = n.slice(0, 60); saveLists(); refreshStChooser(); } renderReview(); }
+});
+$('#review').addEventListener('click', e => {
+  const t = e.target.closest('[data-lview],[data-lrev],[data-ledit],[data-ldel],[data-lcancel]'); if (!t) return;
+  const d = t.dataset;
+  if (d.lcancel) renderMyLists();
+  else if (d.ledit) renderMyLists(d.ledit);
+  else if (d.lrev){ R.src = 'L:' + d.lrev; store.set('hsk.src', R.src); renderReview(); window.scrollTo({top:0, behavior:'smooth'}); }
+  else if (d.lview){ setMode('learn'); S.q = ''; $('#q').value = ''; S.st = 'L:' + d.lview; refreshStChooser(); applyFilter(); if (filtered[0] && !matchMedia('(max-width:760px)').matches) select(filtered[0][0]); }
+  else if (d.ldel){
+    if (t.dataset.sure){ LISTS = LISTS.filter(l => l.id !== d.ldel); saveLists(); if (R.src === 'L:' + d.ldel){ R.src = 'srs'; store.set('hsk.src', 'srs'); } refreshStChooser(); renderReview(); }
+    else { t.dataset.sure = '1'; t.textContent = 'Bấm lần nữa để xóa'; t.classList.add('warn'); }
+  }
+});
 function nextCard(){
   R.cur = R.queue[0] || null; R.flipped = false; drawCard();
 }
 function drawCard(){
   const box = $('#cardwrap'); if (!box) return;
   const w = R.cur;
-  if (!w){ box.innerHTML = `<div class="card"><div style="font-size:20px;font-weight:600">Hôm nay đã ôn xong ${S.level ? LVN(S.level) : ''}</div><p class="note">Tăng số từ mới mỗi ngày hoặc chọn cấp khác để học tiếp.</p></div>`; return; }
+  if (!w){
+    if (R.src !== 'srs'){
+      const lvTxt = R.src.startsWith('L:') ? '' : (S.level ? ' ở ' + LVN(S.level) : '');
+      box.innerHTML = R.total ? `<div class="card"><div style="font-size:20px;font-weight:600">Đã ôn hết ${R.total} thẻ</div><p class="note">${esc(srcLabel(R.src))}${lvTxt}</p><div class="btns" style="justify-content:center"><button class="btn pri" id="again">Ôn lại</button></div></div>`
+        : `<div class="card"><div style="font-size:20px;font-weight:600">Chưa có từ nào</div><p class="note">${R.src.startsWith('L:') ? 'Danh sách này còn trống. Mở một từ và bấm “Lưu vào danh sách” để thêm.' : `Chưa có từ ${esc(srcLabel(R.src).toLowerCase())}${lvTxt}. Mở một từ và bấm “Đang học” hoặc “Đã thuộc”.`}</p></div>`;
+      return;
+    }
+    box.innerHTML = `<div class="card"><div style="font-size:20px;font-weight:600">Hôm nay đã ôn xong ${S.level ? LVN(S.level) : ''}</div><p class="note">Tăng số từ mới mỗi ngày hoặc chọn cấp khác để học tiếp.</p></div>`; return;
+  }
   const front = R.dir === 'vi' ? `<div class="front vi">${esc(w[5])}</div>` : R.dir === 'audio' ? `<button class="btn pri" data-say="${esc(w[2])}">${ICON.play} Nghe lại</button>` : `<div class="front">${esc(w[2])}</div>`;
   box.innerHTML = `<div class="card${R.flipped ? ' back' : ''}" id="card" tabindex="0" aria-label="Thẻ học: chạm để lật, vuốt phải nếu nhớ, vuốt trái nếu chưa nhớ"><span class="swl no">Chưa nhớ</span><span class="swl ok">Nhớ rồi</span>${front}
     ${R.flipped ? `<div class="ans">${R.dir !== 'zh' ? `<div class="zh" style="font-size:56px">${esc(w[2])}</div>` : ''}<div class="pyline">${esc(w[3])}</div>${w[4] ? `<div class="hv">Hán Việt: <b>${esc(w[4])}</b></div>` : ''}${R.dir !== 'vi' ? `<div class="mean">${esc(w[5])}</div>` : ''}<div class="zh" style="font-size:17px;margin-top:6px">${hl(w[6], w[2])}</div><div class="note" style="margin:0">${esc(w[8])}</div>
-      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>` : `<span class="note fliphint">Chạm vào thẻ để lật · ${LVN(w[1])}</span>`}
+      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>` : `<span class="note fliphint">Chạm vào thẻ để lật · ${LVN(w[1])}${R.src !== 'srs' ? ` · ${R.done + 1}/${R.total}` : ''}</span>`}
   </div>
   ${R.flipped ? `<div class="grade"><button class="g0" data-g="0">Chưa nhớ<small>phím 1</small></button><button class="g1" data-g="1">Hơi khó<small>phím 2</small></button><button class="g2" data-g="2">Nhớ rồi<small>phím 3</small></button></div>` : ''}`;
   if (R.dir === 'audio' && !R.flipped) speak(w[2]);
@@ -1173,12 +1256,13 @@ function doGrade(g){
   const w = R.cur; if (!w) return;
   if (!PROG[w[0]]){ const t = today(); const nd = store.get('hsk.newDay', {d:0,n:0}); store.set('hsk.newDay', {d:t, n:(nd.d===t?nd.n:0)+1}); }
   grade(w[0], g);
-  R.queue.shift();
+  R.queue.shift(); if (g !== 0) R.done++;
   if (g === 0) R.queue.splice(Math.min(R.queue.length, 4), 0, w);
   nextCard();
 }
 $('#review').addEventListener('click', e => {
   const g = e.target.closest('[data-g]'); if (g){ const v = +g.dataset.g; if (v === 1){ CARD_ENTER = 'enter'; doGrade(1); } else flyCard(v === 2 ? 1 : -1, v); return; }
+  if (e.target.closest('#again')){ buildQueue(); CARD_ENTER = 'enter'; nextCard(); return; }
   if (e.target.closest('#open')){ const id = R.cur[0]; setMode('learn'); S.q = ''; $('#q').value=''; applyFilter(); select(id, true); }
 });
 document.addEventListener('keydown', e => {
@@ -1189,6 +1273,28 @@ document.addEventListener('keydown', e => {
   else if (R.flipped && ['1','2','3'].includes(e.key)){ const v = +e.key - 1; if (v === 1){ CARD_ENTER = 'enter'; doGrade(1); } else flyCard(v === 2 ? 1 : -1, v); }
 });
 
+
+// ---------- "save to list" popup on the word page ----------
+function listPop(btn, wid){
+  if (POP && POP._owner === btn){ closePop(); return; } closePop();
+  const phone = matchMedia('(max-width:760px)').matches;
+  POP = document.createElement('div'); POP._owner = btn; POP.className = 'pop' + (phone ? ' sheetpop' : '');
+  const draw = () => {
+    const list = POP.querySelector('.pop-list');
+    list.innerHTML = (LISTS.length ? LISTS.map(l => `<button type="button" role="option" data-lid="${l.id}" aria-selected="${l.ids.includes(wid)}">${esc(l.name)}<small>${l.ids.length} từ</small><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></button>`).join('') : '<div class="pop-empty">Chưa có danh sách nào. Đặt tên để tạo danh sách đầu tiên.</div>') +
+      `<form class="pop-new"><input name="n" maxlength="60" placeholder="Tên danh sách mới" aria-label="Tên danh sách mới" autocomplete="off"><button type="submit">Tạo</button></form>`;
+    list.querySelector('form').onsubmit = ev => { ev.preventDefault(); const l = newList(ev.target.n.value); if (l){ l.ids.push(wid); saveLists(); draw(); renderSheet(); POP._owner = $('#addlist'); } };
+  };
+  POP.innerHTML = `${phone ? '<div class="pop-h">Lưu vào danh sách</div>' : ''}<div class="pop-list" role="listbox" aria-multiselectable="true"></div>`;
+  if (phone){ const bd = document.createElement('div'); bd.className = 'pop-bd'; POP.prepend(bd); bd.onclick = closePop; }
+  document.body.appendChild(POP); draw();
+  if (!phone){ const r = btn.getBoundingClientRect(); const w = 280; POP.querySelector('.pop-list').style.cssText = `position:fixed;top:${Math.min(r.bottom + 6, innerHeight - 320)}px;left:${Math.max(12, Math.min(r.left, innerWidth - w - 12))}px;width:${w}px`; }
+  POP.querySelector('.pop-list').addEventListener('click', ev => {
+    const b = ev.target.closest('[data-lid]'); if (!b) return;
+    const l = listById(b.dataset.lid); const i = l.ids.indexOf(wid); if (i >= 0) l.ids.splice(i, 1); else l.ids.push(wid);
+    saveLists(); draw(); renderSheet(); POP._owner = $('#addlist'); if (S.st.startsWith('L:')) { applyFilter(); }
+  });
+}
 
 // ---------- chooser: segmented buttons; when they don't fit the width they fold into one button that opens a popup ----------
 let POP = null;
