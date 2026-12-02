@@ -1,12 +1,12 @@
-Sổ từ HSK 1–6
-Copyright © 2026 project-app-369. All rights reserved.
+Hanzi Daily
+Copyright © 2026 Riowin Apps. All rights reserved.
 
 ==========================================================================
 TIẾNG VIỆT
 ==========================================================================
 
 Trừ các thành phần của bên thứ ba nêu ở dưới, toàn bộ ứng dụng này thuộc
-quyền sở hữu của chủ sở hữu (project-app-369), bao gồm:
+quyền sở hữu của Riowin Apps, bao gồm:
 
   - mã nguồn: index.html, credits.html, sw.js, manifest.webmanifest, tools/;
   - thiết kế giao diện, biểu tượng, ảnh chia sẻ và ảnh chụp màn hình
@@ -16,7 +16,7 @@ quyền sở hữu của chủ sở hữu (project-app-369), bao gồm:
 
 Không ai được sao chép, phân phối lại, sửa đổi, bán, cho thuê, hay dùng
 các phần trên để tạo sản phẩm khác khi chưa có sự đồng ý bằng văn bản của
-chủ sở hữu. Việc xem mã nguồn trên GitHub hoặc dùng trang web để học cá
+Riowin Apps. Việc xem mã nguồn trên GitHub hoặc dùng trang web để học cá
 nhân không cấp thêm quyền nào khác.
 
 Thành phần của bên thứ ba
@@ -29,8 +29,7 @@ third_party/. Tóm tắt:
 
   - hanzi-writer.min.js ............ MIT
   - strokes/*.json ................. Arphic Public License
-  - fonts/ukai-hsk.woff2 ........... Arphic Public License
-  - fonts/wenkai-fill.woff2 ........ SIL Open Font License 1.1
+  - fonts/wenkai-hsk.woff2 ......... SIL Open Font License 1.1
   - fonts/be-vietnam-pro-*.woff2,
     fonts/bvp-pinyin-*.woff2 ....... SIL Open Font License 1.1
   - chars.json: các trường lấy từ Make Me a Hanzi (en, r, d, t, se, ph, py
@@ -45,7 +44,7 @@ ENGLISH
 ==========================================================================
 
 Except for the third-party components listed below, this application is
-the property of its owner (project-app-369), including:
+the property of Riowin Apps, including:
 
   - the source code: index.html, credits.html, sw.js, manifest.webmanifest,
     tools/;
@@ -56,8 +55,8 @@ the property of its owner (project-app-369), including:
     chars.json.
 
 No part listed above may be copied, redistributed, modified, sold, rented
-or used to build another product without the owner's prior written
-permission. Viewing the source on GitHub or using the website for personal
+or used to build another product without the prior written
+permission of Riowin Apps. Viewing the source on GitHub or using the website for personal
 study grants no further rights.
 
 Third-party components
@@ -70,8 +69,7 @@ third_party/. Summary:
 
   - hanzi-writer.min.js ............ MIT
   - strokes/*.json ................. Arphic Public License
-  - fonts/ukai-hsk.woff2 ........... Arphic Public License
-  - fonts/wenkai-fill.woff2 ........ SIL Open Font License 1.1
+  - fonts/wenkai-hsk.woff2 ......... SIL Open Font License 1.1
   - fonts/be-vietnam-pro-*.woff2,
     fonts/bvp-pinyin-*.woff2 ....... SIL Open Font License 1.1
   - chars.json: fields taken from Make Me a Hanzi (en, r, d, t, se, ph, py

@@ -1,6 +1,8 @@
-# Từ vựng HSK 1–6
+# Hanzi Daily
 
-Sổ từ học trọn bộ 5.002 từ vựng HSK 1–6. Mỗi từ có pinyin, âm Hán Việt, nghĩa tiếng Việt, bộ thủ và cách tách chữ, nét viết động, phát âm, và 3 câu ví dụ. Có thêm các phần Liên từ, Bộ thủ (214), Câu cửa miệng và Lượng từ, cùng chế độ ôn thẻ.
+Học từ vựng HSK 1–6 mỗi ngày.
+
+Hanzi Daily giúp bạn học trọn bộ 5.002 từ vựng HSK 1–6. Mỗi từ có pinyin, âm Hán Việt, nghĩa tiếng Việt, bộ thủ và cách tách chữ, nét viết động, phát âm, và 3 câu ví dụ. Có thêm các phần Liên từ, Bộ thủ (214), Câu cửa miệng và Lượng từ, cùng chế độ ôn thẻ.
 
 Đây là trang tĩnh, không cần đăng nhập. Tiến độ học được lưu trong trình duyệt của bạn. Có thể cài như ứng dụng (PWA) trên điện thoại và máy tính, dùng được khi mất mạng sau lần mở đầu tiên.
 
@@ -18,11 +20,11 @@ Nguồn dữ liệu chữ: Make Me a Hanzi, hanzi-writer-data, Unihan.
 
 ## Font
 Font được nhúng sẵn trong `fonts/`, hiển thị giống nhau trên mọi thiết bị:
-- Chữ Hán: AR PL UKai (kiểu chữ Khải/KaiTi, Arphic Public License), rút gọn còn các chữ dùng trong sổ; vài bộ kiện hiếm lấy từ LXGW WenKai (OFL).
+- Chữ Hán: LXGW WenKai (kiểu chữ Khải, SIL OFL 1.1), rút gọn còn các chữ dùng trong app.
 - Tiếng Việt và pinyin: Be Vietnam Pro (OFL), bổ sung dấu thanh pinyin ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ.
 
 ## Giấy phép
-Mã nguồn, thiết kế và phần biên soạn nội dung: © 2026 project-app-369, bảo lưu mọi quyền (xem [LICENSE](LICENSE)).
+Mã nguồn, thiết kế và nội dung: © 2026 Riowin Apps, bảo lưu mọi quyền (xem [LICENSE](LICENSE)).
 Thư viện, dữ liệu và font của bên thứ ba theo giấy phép riêng, liệt kê trong [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md); bản gốc và văn bản giấy phép nằm trong [third_party/](third_party/).
 
 Ứng dụng không liên kết với Hanban/CLEC hay Chinese Testing International (CTI).

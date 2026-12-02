@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ghi công và giấy phép · Sổ từ HSK 1–6</title>
-<meta name="description" content="Ghi công các thư viện, dữ liệu, font và những người đóng góp cho Sổ từ HSK 1–6.">
+<title>Ghi công và giấy phép · Hanzi Daily</title>
+<meta name="description" content="Ghi công các thư viện, dữ liệu, và font dùng trong Hanzi Daily.">
 <meta name="theme-color" content="#eceae4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -21,11 +21,10 @@
 @font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Be Vietnam Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/bvp-pinyin-600.woff2) format('woff2');unicode-range:U+01CD-01DC,U+01F8-01F9,U+02C7,U+02C9-02CB}
-@font-face{font-family:'KaiTi HSK';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/ukai-hsk.woff2) format('woff2')}
-@font-face{font-family:'KaiTi HSK Fill';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/wenkai-fill.woff2) format('woff2')}
+@font-face{font-family:'WenKai HSK';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/wenkai-hsk.woff2) format('woff2')}
 
 :root{--paper:#eceae4;--sheet:#f6f5f1;--ink:#1d1b18;--muted:#6f6a61;--line:#d3cfc5;--seal:#b8322a;--seal-soft:#f1e0da;
-  --hanzi:"KaiTi HSK","KaiTi HSK Fill",serif;--body:"Be Vietnam Pro","KaiTi HSK","KaiTi HSK Fill",sans-serif;color-scheme:light}
+  --hanzi:"WenKai HSK",serif;--body:"Be Vietnam Pro","WenKai HSK",sans-serif;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#16150f;--sheet:#1c1a14;--ink:#ebe6da;--muted:#9c9585;--line:#2e2b22;--seal:#e0604f;--seal-soft:#3a1f19;color-scheme:dark}}
 :root[data-theme="dark"]{--paper:#16150f;--sheet:#1c1a14;--ink:#ebe6da;--muted:#9c9585;--line:#2e2b22;--seal:#e0604f;--seal-soft:#3a1f19;color-scheme:dark}
 *{box-sizing:border-box}
@@ -60,16 +59,16 @@ ul.cr li:first-child{border-top:0}
 <body>
 <header>
   <div class="bar">
-    <a class="back" href="./" aria-label="Về Sổ từ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg><span>Sổ từ</span></a>
+    <a class="back" href="./" aria-label="Về Hanzi Daily"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg><span>Hanzi Daily</span></a>
     <div class="seal" aria-hidden="true">汉</div>
-    <div><h1>Ghi công và giấy phép</h1><small>Sổ từ HSK 1–6</small></div>
+    <div><h1>Ghi công và giấy phép</h1><small>Hanzi Daily</small></div>
   </div>
 </header>
 
 <main>
   <section>
     <h2>Về ứng dụng</h2>
-    <p>Sổ từ HSK 1–6 © 2026 project-app-369. Bảo lưu mọi quyền đối với mã nguồn, thiết kế và phần biên soạn nội dung của ứng dụng (xem <a href="https://github.com/project-app-369/tiengtrung-hsk/blob/main/LICENSE">LICENSE</a>).</p>
+    <p>Hanzi Daily © 2026 Riowin Apps. Bảo lưu mọi quyền đối với mã nguồn, thiết kế và nội dung của ứng dụng (xem <a href="https://github.com/project-app-369/tiengtrung-hsk/blob/main/LICENSE">LICENSE</a>).</p>
     <p>Ứng dụng được xây dựng trên công sức của nhiều dự án mở. Chân thành cảm ơn các tác giả dưới đây. Mỗi thành phần vẫn theo giấy phép riêng của nó; danh sách đầy đủ có phiên bản và nguồn nằm trong <a href="https://github.com/project-app-369/tiengtrung-hsk/blob/main/THIRD_PARTY_NOTICES.md">THIRD_PARTY_NOTICES</a>, mã nguồn và văn bản giấy phép gốc nằm trong thư mục <a href="https://github.com/project-app-369/tiengtrung-hsk/tree/main/third_party">third_party</a>.</p>
   </section>
 
@@ -96,10 +95,8 @@ ul.cr li:first-child{border-top:0}
   <section>
     <h2>Font chữ</h2>
     <ul class="cr">
-      <li><span class="name">AR PL UKai</span><span class="lic">Arphic Public License</span>
-        <span class="meta">Chữ Hán kiểu Khải (<span class="zh">楷书</span>). © 1994–1999 Arphic Technology Co., Ltd.; bản chỉnh sửa © 2003–2007 Arne Goetje. Đã rút gọn còn các chữ dùng trong sổ. <a href="third_party/fonts/arphic-ukai/license/english/ARPHICPL.TXT">Giấy phép</a></span></li>
       <li><span class="name">LXGW WenKai</span><span class="lic">SIL OFL 1.1</span>
-        <span class="meta">Bổ sung 10 bộ kiện hiếm. © 2021–2023 LXGW; © 2020 The Klee Project Authors. <a href="https://github.com/lxgw/LxgwWenKai">github.com/lxgw/LxgwWenKai</a> · <a href="third_party/fonts/lxgw-wenkai/OFL.txt">Giấy phép</a></span></li>
+        <span class="meta">Chữ Hán kiểu Khải (<span class="zh">楷书</span>). © 2021–2023 LXGW; © 2020 The Klee Project Authors. Đã rút gọn còn các chữ dùng trong app. <a href="https://github.com/lxgw/LxgwWenKai">github.com/lxgw/LxgwWenKai</a> · <a href="third_party/fonts/lxgw-wenkai/OFL.txt">Giấy phép</a></span></li>
       <li><span class="name">Be Vietnam Pro</span><span class="lic">SIL OFL 1.1</span>
         <span class="meta">Chữ tiếng Việt và pinyin. © 2021 The Be Vietnam Pro Project Authors (Lam Bao, Tony Le, Vietanh Nguyen). Đã bổ sung các chữ có dấu thanh pinyin. <a href="https://github.com/bettergui/BeVietnamPro">github.com/bettergui/BeVietnamPro</a> · <a href="third_party/fonts/be-vietnam-pro/OFL.txt">Giấy phép</a></span></li>
     </ul>
@@ -107,24 +104,9 @@ ul.cr li:first-child{border-top:0}
   </section>
 
   <section>
-    <h2>Nội dung và đóng góp</h2>
-    <ul class="cr">
-      <li><span class="name">Danh sách từ vựng HSK 1–6, liên từ, 214 bộ thủ, câu cửa miệng, lượng từ</span>
-        <span class="meta">Biên soạn từ tài liệu học do chủ sở hữu ứng dụng cung cấp.</span></li>
-      <li><span class="name">Câu ví dụ bổ sung và gợi ý cách nhớ</span>
-        <span class="meta">Viết với sự hỗ trợ của Claude (Anthropic). Những phần này có thể chưa hoàn toàn chính xác, hãy đối chiếu khi cần.</span></li>
-      <li><span class="name">Lập trình và thiết kế</span>
-        <span class="meta">project-app-369, với sự hỗ trợ của Claude (Anthropic).</span></li>
-      <li><span class="name">Phát âm</span>
-        <span class="meta">Dùng giọng đọc có sẵn của trình duyệt hoặc hệ điều hành trên máy bạn.</span></li>
-    </ul>
-    <p class="small">Bạn phát hiện lỗi hoặc muốn góp ý? Hãy gửi qua <a href="https://github.com/project-app-369/tiengtrung-hsk/issues">GitHub</a>.</p>
-  </section>
-
-  <section>
     <h2>Tuyên bố</h2>
     <p class="note">Ứng dụng này không liên kết, không được bảo trợ hay xác nhận bởi Hanban, Trung tâm Hợp tác và Giao lưu Ngôn ngữ Trung Quốc (CLEC) hay Chinese Testing International (CTI). HSK là nhãn hiệu của chủ sở hữu nhãn hiệu đó.</p>
-    <p class="small">Ứng dụng được cung cấp nguyên trạng, không kèm bảo đảm. Font và dữ liệu nét chữ theo Arphic Public License đã sửa đổi được cung cấp tự do tại <a href="https://github.com/project-app-369/tiengtrung-hsk">github.com/project-app-369/tiengtrung-hsk</a>.</p>
+    <p class="small">Ứng dụng được cung cấp nguyên trạng, không kèm bảo đảm. Dữ liệu nét chữ theo Arphic Public License đã sửa đổi được cung cấp tự do tại <a href="https://github.com/project-app-369/tiengtrung-hsk">github.com/project-app-369/tiengtrung-hsk</a>.</p>
   </section>
 </main>
 </body>

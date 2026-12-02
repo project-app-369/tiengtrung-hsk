@@ -1,7 +1,7 @@
 {
-  "name": "Sổ từ HSK 1–6",
-  "short_name": "Sổ từ HSK",
-  "description": "Học trọn bộ 5.002 từ vựng HSK 1–6: pinyin, Hán Việt, bộ thủ, nét viết, phát âm và 3 ví dụ cho mỗi từ.",
+  "name": "Hanzi Daily – Từ vựng HSK 1–6",
+  "short_name": "Hanzi Daily",
+  "description": "Hanzi Daily: học mỗi ngày trọn bộ 5.002 từ vựng HSK 1–6 với pinyin, Hán Việt, bộ thủ, nét viết, phát âm và 3 ví dụ cho mỗi từ.",
   "lang": "vi",
   "dir": "ltr",
   "id": "./",
@@ -60,7 +60,7 @@
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Sổ từ HSK trên máy tính"
+      "label": "Hanzi Daily trên máy tính"
     }
   ]
 }
