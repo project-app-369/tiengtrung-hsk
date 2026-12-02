@@ -484,7 +484,7 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,trans
   </div>
   <div id="review" class="review" hidden></div>
 </main>
-<footer>Bộ thủ, cấu tạo chữ và nét viết: Make Me a Hanzi / Hanzi Writer (Arphic PL). Âm Hán Việt: Unihan kèm bổ sung, nên tham khảo. Phần đánh dấu <span class="src gen">✦ Gợi ý</span> là nội dung do AI tạo, hãy đối chiếu khi cần. <a href="credits.html">Ghi công và giấy phép</a> · Không liên kết với Hanban/CLEC hay CTI.</footer>
+<footer>Bộ thủ, cấu tạo chữ và nét viết: Make Me a Hanzi / Hanzi Writer (Arphic PL). Âm Hán Việt: biên soạn thủ công. <a href="credits.html">Ghi công và giấy phép</a> · Không liên kết với Hanban/CLEC hay CTI.</footer>
 
 <script src="hanzi-writer.min.js"></script>
 <script>
@@ -746,7 +746,7 @@ function renderSheet(){
       <p class="note">Nét màu đỏ trong ô là phần bộ thủ. “Luyện viết” để tự vẽ từng nét bằng chuột hoặc ngón tay. Từ nhiều chữ: bấm từng chữ ở hàng trên (hoặc phím ← →) để chuyển.</p></section>
 
     <section class="blk"><h3>Ví dụ</h3>
-      <div><div style="margin-bottom:4px"><span class="src file">${w[1] === 7 ? 'Câu trong sổ từ' : 'Từ file của bạn'}</span></div>${exHTML({zh:w[6],py:w[7],vi:w[8]}, 1, {word:w[2]})}</div>
+      <div>${exHTML({zh:w[6],py:w[7],vi:w[8]}, 1, {word:w[2]})}</div>
       <div id="gex"></div>
     </section>
 
@@ -756,7 +756,7 @@ function renderSheet(){
     }).join('')}</div>${toneNotes(w, syls)}</section>
 
     <section class="blk"><h3>Cách nhớ</h3>
-      <div class="tip"><span class="src auto">Tự động từ cấu tạo chữ</span><div style="margin-top:6px">${autoTip(w) || 'Chưa có dữ liệu cấu tạo cho từ này.'}</div></div>
+      <div class="tip"><div>${autoTip(w) || 'Chưa có dữ liệu cấu tạo cho từ này.'}</div></div>
       <div id="gtip"></div>
     </section>`;
   renderChars(w, chars);
@@ -818,13 +818,13 @@ function renderGen(w){
   if (!tip) return;
   const st = EXS[w[0]];
   if (st){
-    tip.innerHTML = g && g.tip ? `<div class="tip"><span class="src gen">✦ Gợi ý</span><div style="margin-top:6px">${esc(g.tip)}</div></div>` : '';
-    exs.innerHTML = `<div style="margin:10px 0 4px"><span class="src gen">✦ Ví dụ bổ sung</span></div>` + st.slice(0,2).map((e, i) => exHTML({zh:e[0], py:e[1], vi:e[2]}, i+2, {word:w[2]})).join('');
+    tip.innerHTML = g && g.tip ? `<div class="tip"><div>${esc(g.tip)}</div></div>` : '';
+    exs.innerHTML = st.slice(0,2).map((e, i) => exHTML({zh:e[0], py:e[1], vi:e[2]}, i+2, {word:w[2]})).join('');
     return;
   }
   if (g){
-    tip.innerHTML = g.tip ? `<div class="tip"><span class="src gen">✦ Gợi ý</span><div style="margin-top:6px">${esc(g.tip)}</div></div>` : '';
-    exs.innerHTML = `<div style="margin:10px 0 4px"><span class="src gen">✦ Gợi ý</span></div>` + (g.ex || []).slice(0,2).map((e, i) => exHTML(e, i+2, {word:w[2]})).join('');
+    tip.innerHTML = g.tip ? `<div class="tip"><div>${esc(g.tip)}</div></div>` : '';
+    exs.innerHTML = (g.ex || []).slice(0,2).map((e, i) => exHTML(e, i+2, {word:w[2]})).join('');
     return;
   }
   tip.innerHTML = '';
@@ -1001,8 +1001,8 @@ function renderSecSheet(){
     ${chars.length && chars.length <= 10 ? `<section class="blk"><h3>Từng chữ</h3><div class="ctiles">${[...new Set(chars)].map(c => { const x = CH[c] || {}; const w = WORDS.find(w => w[2] === c); return `<button class="ctile" ${w ? `data-goword="${w[0]}"` : 'disabled'}><b class="zh">${esc(c)}</b><span>${esc(x.py || '')}${x.hv ? ' · ' + esc(x.hv) : ''}</span><small>${x.r ? 'Bộ ' + esc(x.r) + ' ' + esc((RAD[x.r] || [''])[0]) : ''}</small></button>`; }).join('')}</div><p class="note">Bấm vào chữ để mở trang từ vựng của chữ đó (nét viết, bộ thủ, cách nhớ).</p></section>` : ''}
     ${syls.length && syls.length <= 8 ? `<section class="blk"><h3>Cách đọc</h3><div class="pron">${syls.map((s, i) => { const tips = pronGuide(s); return `<div class="syl"><div class="s t${s.tone}">${esc(s.text)}<small>${esc(chars[i] || '')}</small></div><ul><li>${TONE_VI[s.tone]}</li>${tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`; }).join('')}</div></section>` : ''}
     <section class="blk"><h3>Ví dụ</h3>
-      ${EXS[it.id] ? `<div style="margin-bottom:4px"><span class="src gen">✦ Ví dụ bổ sung</span></div>` + EXS[it.id].map((e, i) => exHTML({zh:e[0], py:e[1], vi:e[2]}, i+1, {word: it.zh.split(/\.{2,}|…+|\//)[0].replace(/^[.…\s]+/, '')})).join('') : ''}
-      ${matches.length ? `<div style="margin:12px 0 4px"><span class="src file">Câu trong sổ từ HSK của bạn</span></div>` + matches.map((x, i) => `<div class="ex"><span class="n">${(EXS[it.id] || []).length + i + 1}</span><div><div class="row"><button class="icon" data-say="${esc(x.w[6])}" aria-label="Nghe câu ví dụ">${ICON.play}</button><div style="min-width:0"><div class="zh">${hlParts(x.w[6], x.parts)}</div><div class="py">${esc(x.w[7])}</div><div class="vi">${esc(x.w[8])}</div><div class="note" style="margin:2px 0 0">Ví dụ của từ <a href="#" data-goword="${x.w[0]}">${esc(x.w[2])}</a> (${LVN(x.w[1])})</div></div></div></div></div>`).join('') : ''}
+      ${EXS[it.id] ? EXS[it.id].map((e, i) => exHTML({zh:e[0], py:e[1], vi:e[2]}, i+1, {word: it.zh.split(/\.{2,}|…+|\//)[0].replace(/^[.…\s]+/, '')})).join('') : ''}
+      ${matches.length ? `` + matches.map((x, i) => `<div class="ex"><span class="n">${(EXS[it.id] || []).length + i + 1}</span><div><div class="row"><button class="icon" data-say="${esc(x.w[6])}" aria-label="Nghe câu ví dụ">${ICON.play}</button><div style="min-width:0"><div class="zh">${hlParts(x.w[6], x.parts)}</div><div class="py">${esc(x.w[7])}</div><div class="vi">${esc(x.w[8])}</div><div class="note" style="margin:2px 0 0">Ví dụ của từ <a href="#" data-goword="${x.w[0]}">${esc(x.w[2])}</a> (${LVN(x.w[1])})</div></div></div></div></div>`).join('') : ''}
       <div id="sgex"></div>
     </section>`;
   if (!EXS[it.id]) renderSecGen(it, matches.length);
@@ -1011,11 +1011,11 @@ function renderSecGen(it, offset){
   const box = $('#sgex'); if (!box) return;
   const g = GEN[it.id];
   if (g){
-    box.innerHTML = (g.tip ? `<div class="tip" style="margin:10px 0"><span class="src gen">✦ Gợi ý</span><div style="margin-top:6px">${esc(g.tip)}</div></div>` : `<div style="margin:10px 0 4px"><span class="src gen">✦ Gợi ý</span></div>`) +
+    box.innerHTML = (g.tip ? `<div class="tip" style="margin:10px 0"><div>${esc(g.tip)}</div></div>` : '') +
       (g.ex || []).map((e, i) => exHTML(e, offset + i + 1, {word: it.zh.split(/\.{2,}|…|\//)[0]})).join('');
     return;
   }
-  if (!sampleFn){ box.innerHTML = `<p class="note">Ví dụ bổ sung do Claude tạo khi bạn mở trang trong Claude.</p>`; return; }
+  if (!sampleFn){ box.innerHTML = ''; return; }
   box.innerHTML = `<div class="gen-box" style="margin-top:10px"><p>Claude có thể viết mẹo dùng và 2 câu ví dụ cho mục này và vài mục tiếp theo, rồi lưu lại cho lần sau.</p><button class="btn pri" data-secgen="1">${ICON.spark} Tạo ví dụ</button><span class="status" id="sgstat"></span></div>`;
   if (store.get('hsk.autogen', false)) pullGen(it.id).then(() => { if (!GEN[it.id] && SEC[S.mode] && SEC[S.mode].sel === it.id) genSec(it); });
 }
@@ -1072,9 +1072,8 @@ function renderRadical(el, r){
       ${r.v.length ? `<p class="note">Khi đứng trong chữ khác, bộ ${esc(r.name)} thường viết thành ${r.v.map(v => `<span class="zh">${esc(v)}</span>`).join(', ')}.</p>` : ''}</section>
     <section class="blk"><h3>Ví dụ</h3>${r.ex.slice(0,3).map(([c, wid], i) => { const w = WORDS.find(x => x[0] === wid); return w ? `<div class="ex"><span class="n">${i+1}</span><div><div class="row"><button class="icon" data-say="${esc(w[6])}" aria-label="Nghe câu ví dụ">${ICON.play}</button><div style="min-width:0"><div class="note" style="margin:0 0 2px">Chữ <b class="zh" style="color:var(--seal)">${esc(c)}</b> (bộ ${esc(r.name)}) trong từ <a href="#" data-goword="${w[0]}" class="zh">${esc(w[2])}</a> · ${esc(w[3])} · ${esc(w[5])}</div><div class="zh">${hl(w[6], c)}</div><div class="py">${esc(w[7])}</div><div class="vi">${esc(w[8])}</div></div></div></div></div>` : ''; }).join('') || '<p class="note">Chưa có ví dụ trong danh sách HSK.</p>'}</section>
     <section class="blk"><h3>Chữ HSK có bộ này${r.cnt > r.ex.length ? ` (${r.ex.length} chữ đầu trong ${r.cnt})` : ''}</h3>
-      ${r.ex.length ? `<div class="ctiles">${r.ex.map(([c, wid]) => { const x = CH[c] || {}; const w = WORDS.find(w => w[0] === wid); return `<button class="ctile" data-goword="${wid}"><b class="zh">${esc(c)}</b><span>${esc(x.py || '')}${x.hv ? ' · ' + esc(x.hv) : ''}</span><small>${w ? esc(w[2]) + ': ' + esc(w[5]) : ''}</small></button>`; }).join('')}</div><p class="note">Bấm vào chữ để mở trang từ vựng. Muốn xem hết, gõ bộ thủ vào ô tìm kiếm ở mục Từ vựng.</p>` : '<p class="note">Không có chữ nào trong danh sách HSK của bạn dùng bộ này làm bộ thủ chính.</p>'}
-    </section>
-    <p class="note"><span class="src file">Từ file 214 bộ thủ của bạn</span> tên và giải nghĩa. Pinyin, nét viết và danh sách chữ HSK được thêm tự động.</p>`;
+      ${r.ex.length ? `<div class="ctiles">${r.ex.map(([c, wid]) => { const x = CH[c] || {}; const w = WORDS.find(w => w[0] === wid); return `<button class="ctile" data-goword="${wid}"><b class="zh">${esc(c)}</b><span>${esc(x.py || '')}${x.hv ? ' · ' + esc(x.hv) : ''}</span><small>${w ? esc(w[2]) + ': ' + esc(w[5]) : ''}</small></button>`; }).join('')}</div><p class="note">Bấm vào chữ để mở trang từ vựng. Muốn xem hết, gõ bộ thủ vào ô tìm kiếm ở mục Từ vựng.</p>` : '<p class="note">Không có chữ nào trong danh sách HSK dùng bộ này làm bộ thủ chính.</p>'}
+    </section>`;
   const size = padSize($('#rpad0') && $('#rpad0').closest('.ctiles'), true);
   forms.forEach((f, i) => { writers[i] = makeWriter($('#rpad' + i), f, size); });
   setTimeout(() => { try { writers[0] && writers[0].animateCharacter(); } catch {} }, 250);
