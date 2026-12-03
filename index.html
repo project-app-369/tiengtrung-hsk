@@ -460,6 +460,19 @@ html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--ink) 18%,trans
   #review .stat span{font-size:11px;line-height:1.25;display:block}
   #review .card{min-height:340px}
 }
+
+/* flashcard v9: 3D flip of two stacked faces, card size never changes when flipping */
+#review .card{perspective:1400px;justify-content:stretch}
+#review .card .faces{display:grid;width:100%;flex:1;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.2,1)}
+#review .card .face{grid-area:1/1;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#review .card .face.b{transform:rotateY(180deg)}
+#review .card.back .faces{transform:rotateY(180deg)}
+#review .card.back{background:var(--sheet)}
+#review .card .face[aria-hidden="true"] *{pointer-events:none}
+#review .grade.idle button{opacity:.5}
+#review .card{align-items:stretch;width:100%;box-sizing:border-box}
+#review .card .faces{align-self:stretch;min-width:0}
+#review .card .face{width:100%;min-width:0;box-sizing:border-box}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -1205,20 +1218,25 @@ function drawCard(){
     box.innerHTML = `<div class="card"><div style="font-size:20px;font-weight:600">Hôm nay đã ôn xong ${S.level ? LVN(S.level) : ''}</div><p class="note">Tăng số từ mới mỗi ngày hoặc chọn cấp khác để học tiếp.</p></div>`; return;
   }
   const front = R.dir === 'vi' ? `<div class="front vi">${esc(w[5])}</div>` : R.dir === 'audio' ? `<button class="btn pri" data-say="${esc(w[2])}">${ICON.play} Nghe lại</button>` : `<div class="front">${esc(w[2])}</div>`;
-  box.innerHTML = `<div class="card${R.flipped ? ' back' : ''}" id="card" tabindex="0" aria-label="Thẻ học: chạm để lật, vuốt phải nếu nhớ, vuốt trái nếu chưa nhớ"><span class="swl no">Chưa nhớ</span><span class="swl ok">Nhớ rồi</span>${front}
-    ${R.flipped ? `<div class="ans">${R.dir !== 'zh' ? `<div class="zh" style="font-size:56px">${esc(w[2])}</div>` : ''}<div class="pyline">${esc(w[3])}</div>${w[4] ? `<div class="hv">Hán Việt: <b>${esc(w[4])}</b></div>` : ''}${R.dir !== 'vi' ? `<div class="mean">${esc(w[5])}</div>` : ''}<div class="zh" style="font-size:17px;margin-top:6px">${hl(w[6], w[2])}</div><div class="note" style="margin:0">${esc(w[8])}</div>
-      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>` : `<span class="note fliphint">Chạm vào thẻ để lật · ${LVN(w[1])}${R.src !== 'srs' ? ` · ${R.done + 1}/${R.total}` : ''}</span>`}
+  // both faces are always rendered in the same grid cell, so the card keeps one size before and after flipping
+  const back = `<div class="ans">${R.dir !== 'zh' ? `<div class="zh" style="font-size:56px">${esc(w[2])}</div>` : ''}<div class="pyline">${esc(w[3])}</div>${w[4] ? `<div class="hv">Hán Việt: <b>${esc(w[4])}</b></div>` : ''}${R.dir !== 'vi' ? `<div class="mean">${esc(w[5])}</div>` : ''}<div class="zh" style="font-size:17px;margin-top:6px">${hl(w[6], w[2])}</div><div class="note" style="margin:0">${esc(w[8])}</div>
+      <div class="btns" style="justify-content:center;margin-top:6px"><button class="btn" data-say="${esc(w[2])}">${ICON.play} Nghe</button><button class="btn" id="open">Xem chi tiết</button></div></div>`;
+  box.innerHTML = `<div class="card${R.flipped ? ' back' : ''}" id="card" tabindex="0" aria-label="Thẻ học: chạm để lật, vuốt phải nếu nhớ, vuốt trái nếu chưa nhớ"><span class="swl no">Chưa nhớ</span><span class="swl ok">Nhớ rồi</span>
+    <div class="faces"><div class="face f" aria-hidden="${R.flipped}">${front}<span class="note fliphint">Chạm vào thẻ để lật · ${LVN(w[1])}${R.src !== 'srs' ? ` · ${R.done + 1}/${R.total}` : ''}</span></div><div class="face b" aria-hidden="${!R.flipped}">${front}${back}</div></div>
   </div>
-  ${R.flipped ? `<div class="grade"><button class="g0" data-g="0">Chưa nhớ<small>phím 1</small></button><button class="g1" data-g="1">Hơi khó<small>phím 2</small></button><button class="g2" data-g="2">Nhớ rồi<small>phím 3</small></button></div>` : ''}`;
+  <div class="grade${R.flipped ? '' : ' idle'}"><button class="g0" data-g="0">Chưa nhớ<small>phím 1</small></button><button class="g1" data-g="1">Hơi khó<small>phím 2</small></button><button class="g2" data-g="2">Nhớ rồi<small>phím 3</small></button></div>`;
   if (R.dir === 'audio' && !R.flipped) speak(w[2]);
   const card = $('#card'); if (card && CARD_ENTER){ card.classList.add(CARD_ENTER); CARD_ENTER = ''; }
   if (card) bindCardSwipe(card);
 }
 let CARD_ENTER = 'enter';
 function flipCard(){
-  const card = $('#card'); if (!card || card.classList.contains('turning')) return;
-  card.classList.add('turning');
-  setTimeout(() => { R.flipped = !R.flipped; CARD_ENTER = 'unturn'; drawCard(); }, 160);
+  const card = $('#card'); if (!card) return;
+  R.flipped = !R.flipped;
+  card.classList.toggle('back', R.flipped);
+  card.querySelector('.face.f').setAttribute('aria-hidden', String(R.flipped));
+  card.querySelector('.face.b').setAttribute('aria-hidden', String(!R.flipped));
+  const g = $('#cardwrap .grade'); g && g.classList.toggle('idle', !R.flipped);
 }
 function flyCard(dir, g){
   const card = $('#card'); if (!card) { doGrade(g); return; }
