@@ -1,0 +1,38 @@
+# Liên từ
+lt-1-12|不一会儿||bù yíhuìr
+lt-1-13|一会儿||yíhuìr
+lt-1-17|当…… 是个年轻人的时候|Khi… còn là một thanh niên
+lt-1-18|… 在……岁的时候|Khi… (bao nhiêu) tuổi
+lt-1-19|一……就……|Vừa… liền…, hễ… là…
+lt-2-1|与……相对|Đối diện với…, trái ngược với…
+lt-2-3|在……附近|Ở gần…
+lt-2-4|在……的另一边|Ở phía bên kia của…
+lt-3-2|即……|Tức là…, chính là…
+lt-4-3|同样地|Cũng như vậy, tương tự
+lt-4-4|以相同的方式|Theo cách thức giống nhau
+lt-4-7|正相反|Hoàn toàn ngược lại
+lt-5-6|而且、更重要的|Hơn nữa, quan trọng hơn là…
+lt-8-5|那样的话|Nếu như vậy thì
+lt-11-5|诚实地说||chéngshí de shuō
+# Câu cửa miệng
+cm-1-8|神马东西|Cái quái gì thế
+cm-1-14|差劲||Chàjìn
+cm-1-15|胡说|Nói bậy
+cm-1-28|很感人,永生难忘|Thật cảm động, suốt đời không quên
+cm-1-34|不用了|Không cần đâu
+cm-1-39|随便猜吧.|Cứ đoán bừa đi
+cm-1-51|一半对一半|Mỗi bên một nửa, năm mươi năm mươi
+cm-1-52|好辣|Cay quá
+cm-1-55|我没有什么不可告人的秘密||Wǒ méiyǒu shénme bùkě gào rén de mìmì.
+cm-1-61|仍是这样|Vẫn như vậy
+cm-1-62|这就是结局|Kết cục là vậy đấy
+cm-1-63|好好表现吧|Thể hiện cho tốt nhé|Hǎohǎo biǎoxiàn ba.
+cm-1-66|真的|Thật đấy
+cm-1-67|不得了|Ghê gớm quá, nguy rồi|Bùdéliǎo
+cm-1-69|一言为定|Nói lời giữ lời nhé
+cm-1-71|是有那么一点|Đúng là có một chút
+cm-1-74|你为什么选择我们的公司?||Nǐ wèishénme xuǎnzé wǒmen de gōngsī?
+cm-1-75|想想看|Thử nghĩ xem
+cm-1-79|大概吧|Chắc là vậy|Dàgài ba.
+cm-1-80|太辣|Cay quá|Tài là
+cm-2-2|哇||Wā

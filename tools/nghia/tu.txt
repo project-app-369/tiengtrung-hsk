@@ -1,0 +1,1354 @@
+# id|từ|nghĩa đã sửa|pinyin đã sửa (ô trống = giữ nguyên)
+1-35|汉语|tiếng Trung, tiếng Hán
+1-90|上|lên; trên
+1-94|什么|gì, cái gì
+1-116|下|xuống; dưới
+1-123|小姐|cô (cách xưng hô)
+1-124|些|một vài, những
+1-139|怎么|thế nào, làm sao
+2-7|别|đừng; khác
+2-20|得|phải, cần phải
+2-76|您|ông, bà, ngài (xưng hô lịch sự)
+2-136|运动|vận động, thể thao
+2-137|再|lại, nữa
+3-26|才|mới (nhấn mạnh sự việc xảy ra muộn)
+3-47|蛋糕|bánh ngọt, bánh kem
+3-49|地|một cách… (trợ từ nối trạng ngữ với động từ)
+3-73|附近|vùng lân cận, gần đây
+3-95|黑板|bảng đen
+3-118|角|góc; hào (tiền)
+3-119|脚|bàn chân
+3-120|接|đón, nhận; nối
+3-130|经历|trải nghiệm, từng trải; trải qua
+3-144|蓝|xanh lam, xanh dương
+3-154|楼|tòa nhà; tầng lầu
+3-168|年级|khối lớp, năm học
+3-215|条|sợi, chiếc, con (lượng từ cho vật dài)
+3-221|腿|chân, đùi
+3-227|为|vì, cho
+3-235|现在|hiện tại, bây giờ
+3-260|以为|tưởng rằng, cho rằng
+3-263|一直|luôn luôn, suốt; thẳng một mạch
+3-276|长|lớn lên, mọc; trông (có vẻ)
+3-277|着急|sốt ruột, lo lắng
+3-284|种|loại, giống
+4-6|百分之|phần trăm (%)
+4-14|倍|lần (gấp mấy lần)
+4-15|本来|vốn dĩ, ban đầu
+4-25|饼干|bánh quy
+4-28|不得不|đành phải, buộc phải
+4-37|餐厅|nhà hàng, nhà ăn
+4-40|长城||Chángchéng
+4-41|长江||Chángjiāng
+4-43|场|trận, buổi, suất (lượng từ)
+4-48|乘坐|đi, ngồi (phương tiện giao thông)
+4-50|重新|lại, làm lại từ đầu
+4-61|粗心|cẩu thả, sơ ý
+4-76|当|làm, đảm nhiệm; khi
+4-81|到底|rốt cuộc
+4-95|丢|mất, làm mất; vứt
+4-104|而|mà, còn
+4-144|共同|chung, cùng nhau
+4-155|光|chỉ; hết sạch; ánh sáng
+4-164|海洋|biển, đại dương
+4-165|害羞|xấu hổ, ngại ngùng
+4-171|号码|số, số hiệu
+4-195|既然|đã… thì (nếu như đã)
+4-200|家具|đồ nội thất
+4-204|减肥|giảm cân, giảm béo
+4-205|减少|giảm bớt, cắt giảm
+4-208|奖金|tiền thưởng
+4-249|考虑|cân nhắc, suy nghĩ
+4-286|连|ngay cả; liên tục; nối liền
+4-313|难受|khó chịu; buồn
+4-324|陪|đi cùng, ở bên
+4-332|破|rách, vỡ, hỏng
+4-339|千万|nhất thiết, tuyệt đối
+4-356|然而|nhưng, tuy nhiên
+4-363|入口|lối vào
+4-365|森林|rừng, rừng rậm
+4-367|伤心|đau lòng, buồn
+4-372|申请|xin, nộp đơn xin
+4-376|生命|sinh mệnh, tính mạng
+4-377|生意|việc buôn bán, kinh doanh
+4-378|省|tỉnh; tiết kiệm
+4-392|收|nhận, thu
+4-399|售货员|nhân viên bán hàng
+4-403|数字|chữ số, con số
+4-408|说明|nói rõ, giải thích; bản hướng dẫn
+4-416|孙子|cháu trai (nội)
+4-419|抬|ngẩng; khiêng, nâng
+4-430|提|xách; nêu ra, nhắc đến
+4-432|提前|sớm hơn dự định, trước thời hạn
+4-434|填空|điền vào chỗ trống
+4-443|推迟|hoãn lại, lùi thời gian
+4-445|袜子|tất, vớ
+4-449|往往|thường, thường hay
+4-464|羡慕|ngưỡng mộ, ao ước
+4-469|响|kêu, vang
+4-475|笑话|chuyện cười; chê cười
+4-479|信封|phong bì
+4-483|行|được, ổn
+4-484|醒|tỉnh, thức dậy
+4-492|呀|a, à (trợ từ ngữ khí)
+4-494|亚洲||Yàzhōu
+4-510|页|trang (sách, web)
+4-512|以|lấy, dùng, bằng
+4-515|意见|ý kiến; sự không hài lòng
+4-528|由于|do, bởi vì
+4-531|友谊|tình hữu nghị, tình bạn
+4-532|有趣|thú vị
+4-539|预习|chuẩn bị bài trước
+4-544|阅读|đọc, đọc hiểu
+4-556|真正|thật sự, chân chính
+4-557|整理|sắp xếp, thu dọn, chỉnh lý
+4-570|只好|đành phải
+4-572|指|chỉ vào, chỉ ra; ngón tay
+4-582|专门|chuyên, đặc biệt; chuyên môn
+4-584|转|xoay, quay; chuyển
+4-585|赚|kiếm (tiền), có lãi
+4-593|最好|tốt nhất, tốt nhất là nên
+4-595|左右|khoảng, trên dưới
+4-599|座|tòa, ngọn (lượng từ cho nhà, núi, cầu)
+5-1|哎|này, ôi (thán từ gọi hoặc ngạc nhiên)
+5-2|唉|ôi, haiz (thán từ than thở)
+5-21|保留|giữ lại, bảo lưu
+5-23|报到|trình diện, báo danh, làm thủ tục nhập học
+5-27|抱怨|oán trách, than phiền
+5-28|背|học thuộc lòng; lưng
+5-42|便|liền, thì
+5-44|标点|dấu câu
+5-45|标志|biểu tượng, ký hiệu; đánh dấu
+5-50|表现|thể hiện, biểu hiện
+5-54|播放|phát (nhạc, phim), phát sóng
+5-61|不耐烦|mất kiên nhẫn, bực bội
+5-64|不要紧|không sao, không nghiêm trọng
+5-67|步骤|bước, trình tự
+5-71|采取|áp dụng, dùng (biện pháp)
+5-77|操场|sân tập, sân thể dục
+5-78|操心|lo lắng, bận tâm
+5-79|册|quyển, tập
+5-80|测验|kiểm tra, trắc nghiệm
+5-83|差距|khoảng cách, sự chênh lệch
+5-89|常识|kiến thức thường thức
+5-90|抄|chép, sao chép
+5-97|车库|nhà để xe, gara
+5-101|趁|nhân lúc, tranh thủ
+5-102|称|gọi là; cân
+5-104|称赞|khen ngợi
+5-117|程度|mức độ, trình độ
+5-125|冲|xông, lao tới; xả nước
+5-141|除夕||Chúxī
+5-144|传染|lây, truyền nhiễm
+5-158|从而|do đó, từ đó
+5-159|从前|trước đây, ngày xưa
+5-160|从事|làm (nghề), theo đuổi (sự nghiệp)
+5-165|催|giục, thúc giục
+5-167|措施|biện pháp
+5-171|打交道|giao thiệp, tiếp xúc, làm việc với
+5-174|大方|hào phóng; tự nhiên
+5-178|呆|ngốc, ngây ra; ở lại
+5-181|贷款|vay tiền; khoản vay
+5-184|单纯|đơn thuần, ngây thơ
+5-188|单元|bài (trong sách); đơn nguyên (nhà)
+5-189|耽误|làm lỡ, làm chậm trễ
+5-193|当心|cẩn thận, coi chừng
+5-201|道理|đạo lý, lý lẽ
+5-204|等于|bằng, tương đương
+5-206|的确|đích thực, quả thật
+5-208|地道|chuẩn bản địa, chính gốc
+5-214|递|đưa, chuyển
+5-217|电台|đài phát thanh
+5-219|顶|đỉnh; cái (lượng từ cho mũ); đội
+5-222|洞|cái lỗ, hang động
+5-224|逗|trêu, chọc cười
+5-228|断|đứt, gãy, cắt đứt
+5-230|对比|so sánh, đối chiếu
+5-234|对象|đối tượng; người yêu
+5-235|兑换|đổi (tiền)
+5-238|顿|bữa; trận (lượng từ)
+5-241|朵|bông, đóa, đám (lượng từ cho hoa, mây)
+5-243|恶劣|tồi tệ, khắc nghiệt
+5-246|发愁|lo rầu, buồn lo
+5-251|发票|hóa đơn
+5-263|方|vuông; phương, phía
+5-268|非|không, phi; nhất định phải
+5-273|分配|phân phối, phân công, phân chia
+5-276|纷纷|lần lượt, tới tấp, ùn ùn
+5-281|风险|rủi ro
+5-283|讽刺|châm biếm, mỉa mai
+5-286|扶|đỡ, dìu, vịn
+5-289|辅导|phụ đạo, kèm cặp
+5-291|复制|sao chép
+5-295|改正|sửa chữa, sửa cho đúng
+5-296|盖|đậy, che; xây; đóng (dấu)
+5-306|干活儿|làm việc, lao động
+5-317|各自|tự mỗi người, riêng từng người
+5-318|根|rễ; sợi, cây, khúc (lượng từ cho vật dài)
+5-319|根本|căn bản; hoàn toàn (không)
+5-334|沟通|giao tiếp, trao đổi
+5-336|姑姑|cô (chị em gái của bố)
+5-345|挂号|lấy số khám bệnh; gửi bảo đảm
+5-353|官|quan, quan chức
+5-356|光滑|nhẵn, trơn bóng
+5-357|光临|đến, ghé thăm (kính ngữ)
+5-358|光明|sáng sủa, tươi sáng
+5-359|光盘|đĩa CD, đĩa quang
+5-363|归纳|quy nạp, tóm lại
+5-364|规矩|phép tắc, khuôn phép
+5-367|规则|quy tắc, luật lệ
+5-368|柜台|quầy hàng, quầy giao dịch
+5-369|滚|lăn; cút
+5-371|国庆节||Guóqìngjié
+5-376|过敏|dị ứng
+5-378|哈|ha (tiếng cười)
+5-394|核心|trọng tâm, cốt lõi
+5-395|恨|hận, căm ghét
+5-397|后背|lưng
+5-401|忽视|xem nhẹ, lơ là
+5-402|胡说|nói bậy, nói nhảm
+5-408|划|chèo (thuyền); rạch
+5-409|华裔|người gốc Hoa
+5-415|缓解|làm dịu, giảm bớt
+5-416|幻想|ảo tưởng, mơ tưởng
+5-417|慌张|hoảng hốt, luống cuống
+5-419|灰|màu xám; tro, bụi
+5-455|甲|giáp (can thứ nhất); hạng nhất
+5-457|假设|giả sử; giả thuyết
+5-461|嫁|lấy chồng, gả
+5-466|艰苦|gian khổ
+5-467|兼职|làm thêm, kiêm chức
+5-471|简直|quả thật, đúng là (nhấn mạnh)
+5-474|建筑|công trình kiến trúc; xây dựng
+5-477|讲究|coi trọng, cầu kỳ
+5-478|讲座|buổi tọa đàm, buổi thuyết trình
+5-482|交往|qua lại, giao du
+5-487|教材|giáo trình, tài liệu giảng dạy
+5-491|结实|chắc chắn, bền; rắn chắc
+5-494|接近|đến gần, tiếp cận; gần với
+5-502|届|khóa, kỳ (lượng từ)
+5-506|尽量|cố gắng hết mức
+5-524|巨大|to lớn, khổng lồ
+5-525|具备|có đủ, có sẵn (điều kiện, tư cách)
+5-532|角色|vai diễn, nhân vật
+5-535|均匀|đều, đồng đều
+5-537|开发|khai thác, phát triển (sản phẩm)
+5-538|开放|mở cửa; cởi mở; (hoa) nở
+5-542|看不起|coi thường, khinh
+5-544|靠|dựa vào; gần sát
+5-545|颗|hạt, viên, ngôi (lượng từ cho vật nhỏ, tròn)
+5-546|可见|có thể thấy
+5-553|课程|khóa học, môn học
+5-556|控制|khống chế, kiểm soát
+5-566|烂|nát, thối rữa, rách
+5-583|理论|lý luận, lý thuyết
+5-599|了不起|giỏi giang, phi thường
+5-601|临时|tạm thời, lâm thời
+5-608|浏览|xem lướt, duyệt (web)
+5-612|漏|rò rỉ, dột; bỏ sót
+5-615|录取|tuyển chọn, trúng tuyển
+5-620|落后|lạc hậu, tụt lại phía sau
+5-621|骂|mắng, chửi
+5-624|满足|thỏa mãn, hài lòng; đáp ứng
+5-625|毛病|lỗi, hỏng hóc; tật xấu
+5-645|名牌|hàng hiệu, thương hiệu nổi tiếng
+5-659|某|nào đó (người, việc)
+5-660|木头|gỗ, khúc gỗ
+5-667|脑袋|cái đầu; đầu óc
+5-672|能源|năng lượng, nguồn năng lượng
+5-673|嗯||ń
+5-674|年代|thời đại, thập niên
+5-676|念|đọc; nhớ mong; học
+5-684|欧洲||Ōuzhōu
+5-686|拍|vỗ, đập; chụp, quay (ảnh, phim)
+5-690|培养|bồi dưỡng, đào tạo
+5-695|碰|đụng, chạm; tình cờ gặp
+5-703|飘|bay phất phơ, lơ lửng
+5-706|平|bằng phẳng; hòa (tỉ số)
+5-710|平方|bình phương; mét vuông
+5-716|迫切|cấp thiết, bức thiết
+5-720|期间|trong thời gian, thời kỳ
+5-723|企业|doanh nghiệp, xí nghiệp
+5-725|气氛|bầu không khí
+5-729|前途|tiền đồ, tương lai
+5-730|浅|nông, cạn; nhạt (màu)
+5-736|抢|cướp, giành
+5-738|瞧|nhìn, xem
+5-743|亲自|tự mình, đích thân
+5-745|青|màu xanh
+5-749|轻易|dễ dàng; tùy tiện
+5-751|情景|cảnh tượng, tình cảnh
+5-752|情绪|cảm xúc, tâm trạng
+5-755|球迷|người hâm mộ bóng đá (bóng)
+5-759|去世|qua đời, tạ thế
+5-769|燃烧|cháy, bốc cháy
+5-770|绕|đi vòng, quấn quanh
+5-771|热爱|yêu tha thiết, nhiệt tình yêu mến
+5-773|热心|nhiệt tình, sốt sắng
+5-781|人员|nhân viên, nhân sự
+5-787|日用品|đồ dùng hằng ngày
+5-788|日子|ngày; cuộc sống
+5-794|洒|vãi, rắc, làm đổ
+5-801|晒|phơi; nắng chiếu; tắm nắng
+5-803|闪电|tia chớp
+5-806|善于|giỏi về, có tài về
+5-807|伤害|làm hại, làm tổn thương
+5-808|商品|hàng hóa, sản phẩm
+5-809|商务|thương vụ, công việc kinh doanh
+5-811|上当|mắc lừa, bị lừa
+5-813|舍不得|không nỡ, tiếc
+5-816|设施|cơ sở vật chất, thiết bị
+5-817|射击|bắn súng, xạ kích
+5-820|身材|vóc dáng, thân hình
+5-825|升|lên cao, thăng; lít
+5-842|时刻|thời khắc, khoảnh khắc; luôn luôn
+5-843|时髦|mốt, hợp thời trang
+5-851|实用|thực dụng, hữu ích
+5-856|市场|thị trường; chợ
+5-857|似的|giống như, tựa như
+5-860|事先|trước, từ trước (khi việc xảy ra)
+5-869|首|bài (lượng từ cho thơ, bài hát); đầu
+5-875|输入|nhập vào
+5-876|蔬菜|rau củ
+5-887|说不定|không chừng, có lẽ
+5-890|丝毫|mảy may, một chút (dùng với phủ định)
+5-891|私人|cá nhân, tư nhân
+5-904|所|nơi; ngôi (lượng từ cho nhà, trường); trợ từ
+5-905|锁|cái khóa; khóa lại
+5-906|台阶|bậc thềm, bậc thang
+5-908|太太|bà, vợ
+5-911|烫|bỏng, nóng; là (ủi); uốn (tóc)
+5-914|桃|quả đào
+5-917|套|bộ, căn (lượng từ cho quần áo, nhà)
+5-918|特色|nét đặc sắc, đặc trưng riêng
+5-919|特殊|đặc biệt, đặc thù
+5-924|提问|đặt câu hỏi
+5-926|体会|cảm nhận, thấu hiểu
+5-927|体贴|chu đáo, ân cần
+5-934|挑战|thách thức, thử thách
+5-938|痛快|sung sướng, thỏa thích; thẳng thắn
+5-940|投入|đầu tư vào, dồn sức; nhập tâm
+5-943|突出|nổi bật; làm nổi bật
+5-950|推广|phổ biến, mở rộng
+5-951|推荐|giới thiệu, tiến cử
+5-952|退|lùi, rút; trả lại
+5-953|退步|thụt lùi, sa sút
+5-955|歪|nghiêng, lệch
+5-962|万一|lỡ như, nhỡ may
+5-963|王子|hoàng tử
+5-964|网络|mạng, mạng internet
+5-966|危害|gây hại; mối nguy hại
+5-967|威胁|uy hiếp, đe dọa
+5-970|围巾|khăn quàng cổ
+5-971|围绕|xoay quanh, bao quanh
+5-976|委屈|tủi thân, oan ức
+5-982|胃口|khẩu vị, sự thèm ăn
+5-985|文件|tài liệu, văn kiện
+5-986|文具|văn phòng phẩm, đồ dùng học tập
+5-993|问候|hỏi thăm, gửi lời chào
+5-996|屋子|căn phòng
+5-999|无所谓|không sao cả, không quan trọng
+5-1001|勿|đừng, chớ
+5-1005|吸取|hấp thụ; rút ra (bài học, kinh nghiệm)
+5-1006|吸收|hấp thụ, tiếp thu
+5-1007|戏剧|kịch, hí kịch
+5-1010|细节|chi tiết
+5-1011|瞎|mù; (làm) bừa, linh tinh
+5-1012|下载|tải xuống
+5-1013|吓|dọa, làm sợ
+5-1014|夏令营|trại hè
+5-1015|鲜艳|tươi sáng, rực rỡ
+5-1016|显得|tỏ ra, trông có vẻ
+5-1018|显示|hiển thị, cho thấy
+5-1024|相处|sống cùng, đối xử với nhau
+5-1025|相当|khá, tương đối; tương đương
+5-1026|相对|tương đối; đối nhau
+5-1029|香肠|xúc xích, lạp xưởng
+5-1033|项|hạng mục, môn, điều (lượng từ)
+5-1042|销售|bán hàng, tiêu thụ
+5-1043|小麦|lúa mì
+5-1044|小气|keo kiệt, nhỏ nhen
+5-1049|写作|viết văn, sáng tác
+5-1055|信任|tin tưởng, tín nhiệm
+5-1062|形势|tình thế, tình hình
+5-1063|形象|hình tượng, hình ảnh; sinh động
+5-1064|形状|hình dạng
+5-1070|休闲|nghỉ ngơi, thư giãn
+5-1071|修改|sửa đổi, chỉnh sửa
+5-1073|叙述|kể lại, tường thuật
+5-1076|学历|trình độ học vấn, bằng cấp
+5-1087|演讲|diễn thuyết; bài phát biểu
+5-1092|腰|eo, thắt lưng
+5-1093|摇|lắc, rung
+5-1095|要不|nếu không thì; hay là
+5-1097|业余|ngoài giờ làm; nghiệp dư
+5-1099|一辈子|cả đời
+5-1101|一律|nhất loạt, đều
+5-1102|一再|nhiều lần, hết lần này đến lần khác
+5-1103|一致|nhất trí, thống nhất
+5-1104|依然|vẫn, vẫn như cũ
+5-1106|移民|di dân, người nhập cư
+5-1107|遗憾|đáng tiếc, tiếc nuối
+5-1109|乙|ất (can thứ hai); hạng hai
+5-1111|以来|từ… đến nay, trở lại đây
+5-1115|意外|bất ngờ, ngoài ý muốn; sự cố
+5-1125|营业|mở cửa kinh doanh, hoạt động
+5-1127|应付|ứng phó, đối phó
+5-1134|用功|chăm chỉ (học tập)
+5-1135|用途|công dụng
+5-1137|优美|đẹp, duyên dáng, tao nhã
+5-1138|优势|ưu thế, lợi thế
+5-1141|油炸|chiên ngập dầu, rán
+5-1142|游览|du ngoạn, tham quan
+5-1144|幼儿园|trường mẫu giáo, nhà trẻ
+5-1146|与其|thay vì, thà… còn hơn
+5-1150|预订|đặt trước
+5-1151|预防|phòng ngừa, đề phòng
+5-1152|元旦||Yuándàn
+5-1153|员工|nhân viên
+5-1156|圆|tròn; hình tròn
+5-1159|晕|chóng mặt, choáng; ngất; say (tàu xe)
+5-1163|灾害|thiên tai, tai họa
+5-1165|在乎|để ý, bận tâm
+5-1168|赞美|ca ngợi, khen ngợi
+5-1170|造成|gây ra, tạo thành
+5-1171|则|thì; nhưng lại, còn
+5-1180|长辈|bậc trên, bề trên
+5-1181|涨|tăng lên (giá, mực nước)
+5-1182|掌握|nắm vững, làm chủ
+5-1185|着火|cháy, bốc cháy
+5-1190|针对|nhằm vào
+5-1194|阵|trận, cơn, hồi (lượng từ)
+5-1197|争取|tranh thủ, cố gắng giành lấy
+5-1198|征求|trưng cầu, xin (ý kiến)
+5-1199|睁|mở (mắt)
+5-1203|正|đang; ngay ngắn, thẳng; đúng
+5-1208|挣|kiếm (tiền); giãy giụa
+5-1209|支|chiếc, cây (lượng từ cho bút…)
+5-1210|支票|séc, ngân phiếu
+5-1212|直|thẳng; liên tục
+5-1213|指导|chỉ đạo, hướng dẫn
+5-1216|至于|còn về; đến nỗi
+5-1218|制定|đặt ra, lập ra (chính sách, kế hoạch)
+5-1219|制度|chế độ, quy chế
+5-1220|制造|chế tạo, sản xuất
+5-1233|竹子|cây tre, trúc
+5-1236|主持|chủ trì, dẫn chương trình
+5-1243|主张|chủ trương, quan điểm
+5-1244|煮|luộc, nấu
+5-1247|抓|bắt, nắm lấy; gãi
+5-1248|抓紧|nắm chắc, tranh thủ
+5-1253|装|đựng, lắp; giả vờ
+5-1255|装修|sửa sang, trang trí (nhà)
+5-1261|咨询|tư vấn, hỏi ý kiến
+5-1266|资源|tài nguyên
+5-1268|自从|từ khi, kể từ
+5-1270|自豪|tự hào
+5-1278|总裁|tổng giám đốc, chủ tịch tập đoàn
+5-1281|总算|cuối cùng cũng; xem như
+5-1287|组合|tổ hợp, kết hợp; nhóm
+5-1290|醉|say, say rượu
+5-1294|作为|với tư cách là; coi như
+5-1295|作文|bài tập làm văn
+6-14|暗示|ám chỉ, gợi ý ngầm
+6-16|凹凸|lồi lõm, gồ ghề
+6-18|奥秘|điều huyền bí, bí ẩn
+6-19|扒|bám vào; bới, gạt; lột
+6-23|拔苗助长|nóng vội làm hỏng việc, đốt cháy giai đoạn
+6-24|把关|kiểm soát chặt chẽ, giữ cửa ải
+6-26|把戏|trò ảo thuật; mánh khóe
+6-27|霸道|ngang ngược, bá đạo
+6-32|拜访|đến thăm, thăm viếng
+6-37|颁发|trao tặng, cấp (bằng, giải thưởng)
+6-47|包庇|bao che
+6-48|包袱|tay nải; gánh nặng
+6-66|报复|trả đũa, báo thù
+6-72|报销|thanh toán, hoàn chi phí
+6-85|备忘录|bản ghi nhớ
+6-87|奔驰|phi nhanh, lao vút
+6-90|本人|bản thân (tôi), chính người đó
+6-91|本身|bản thân, tự nó
+6-92|本事|bản lĩnh, tài năng
+6-93|本着|dựa trên, theo (tinh thần, nguyên tắc)
+6-98|迸发|bùng ra, tóe ra
+6-105|弊病|tệ nạn, khuyết tật, sai sót
+6-107|弊端|mặt hại, bất cập
+6-108|闭塞|bít kín; hẻo lánh, thiếu thông tin
+6-110|鞭策|thúc giục, đốc thúc
+6-113|边境|vùng biên giới
+6-119|遍布|phân bố khắp nơi
+6-122|辩解|biện bạch, thanh minh
+6-124|变迁|đổi thay, biến thiên
+6-126|便条|mẩu giấy nhắn
+6-127|便于|tiện cho, dễ cho
+6-131|标本|tiêu bản, mẫu vật
+6-137|表彰|tuyên dương, biểu dương
+6-138|憋|nín, nhịn; bí bức
+6-142|别扭|khó chịu, gượng gạo; trái khoáy
+6-147|并列|đứng ngang hàng, đồng hạng
+6-154|博大精深|rộng lớn, uyên thâm
+6-156|博览会|hội chợ triển lãm
+6-160|补救|cứu vãn, khắc phục
+6-161|哺乳|cho bú, nuôi bằng sữa mẹ
+6-166|不妨|không ngại gì, cứ thử
+6-168|布告|bản thông cáo, yết thị
+6-169|不顾|bất chấp, không màng
+6-170|不禁|không nhịn được, bất giác
+6-172|不堪|không chịu nổi; hết sức (tồi tệ)
+6-174|不愧|không hổ là, xứng đáng là
+6-177|部署|bố trí, triển khai
+6-178|部位|bộ phận, vị trí (cơ thể)
+6-181|不像话|quá đáng, không ra gì
+6-186|不止|không dứt; không chỉ
+6-187|布置|bày biện, trang trí; giao (việc)
+6-189|财富|của cải, tài sản
+6-192|财务|tài vụ, tài chính (công ty)
+6-194|财政|tài chính (nhà nước)
+6-195|采购|thu mua, mua sắm
+6-197|采纳|tiếp thu, chấp nhận (ý kiến)
+6-200|参照|tham chiếu, theo mẫu
+6-204|灿烂|rực rỡ, xán lạn
+6-209|操劳|vất vả lo toan
+6-214|草案|bản dự thảo
+6-215|草率|qua loa, cẩu thả
+6-216|策划|lên kế hoạch, trù tính
+6-218|策略|sách lược, chiến lược
+6-220|层出不穷|liên tiếp xuất hiện, không bao giờ hết
+6-221|层次|tầng thứ, cấp bậc, lớp lang
+6-223|查获|khám xét thu giữ, bắt được
+6-225|刹那|chớp mắt, khoảnh khắc
+6-228|搀|đỡ, dìu; trộn lẫn
+6-232|产业|ngành, sản nghiệp
+6-234|猖狂|ngông cuồng, hung hăng
+6-237|常年|quanh năm, lâu năm
+6-238|尝试|thử, thử nghiệm
+6-246|畅通|thông suốt
+6-267|橙|cam; màu cam
+6-268|盛|đựng, múc (cơm)
+6-269|承办|đảm nhận, đứng ra tổ chức
+6-270|承包|nhận thầu, khoán
+6-274|成交|chốt giao dịch, mua bán xong
+6-276|澄清|làm sáng tỏ; trong vắt
+6-278|乘务员|tiếp viên, nhân viên phục vụ (tàu, máy bay)
+6-279|呈现|hiện ra, thể hiện
+6-285|吃苦|chịu khổ
+6-287|迟缓|chậm chạp
+6-293|充当|đóng vai, làm
+6-294|冲动|bốc đồng, kích động
+6-295|冲击|va đập mạnh; tác động, cú sốc
+6-297|充实|đầy đủ, phong phú; làm phong phú
+6-299|充足|đầy đủ, dồi dào
+6-306|筹备|trù bị, chuẩn bị
+6-313|出身|xuất thân
+6-315|出息|tiền đồ, triển vọng
+6-324|川流不息|nườm nượp không ngừng
+6-338|吹捧|tâng bốc, tán tụng
+6-344|慈祥|hiền từ, hiền hậu
+6-346|刺|gai; đâm, chọc
+6-347|伺候|hầu hạ, chăm sóc
+6-352|凑合|tạm bợ, tạm được; gom lại
+6-354|窜|chạy tán loạn, lủi
+6-356|脆弱|yếu đuối, mong manh
+6-357|搓|vò, xoa, chà
+6-359|挫折|trắc trở, thất bại
+6-360|搭|dựng, bắc; đi (xe); khoác
+6-361|搭档|cộng sự; hợp tác
+6-363|答辩|bảo vệ (luận văn); biện hộ
+6-368|打击|đả kích, giáng đòn; trấn áp
+6-377|大肆|trắng trợn, ồ ạt
+6-379|大意|sơ suất, lơ đễnh; đại ý
+6-380|大致|đại khái, đại thể
+6-381|歹徒|kẻ xấu, côn đồ
+6-382|逮捕|bắt giữ
+6-383|代价|cái giá, giá phải trả
+6-384|代理|đại lý; thay mặt, quyền
+6-386|怠慢|lạnh nhạt, tiếp đón thiếu chu đáo
+6-390|诞辰|ngày sinh (trang trọng)
+6-404|档次|đẳng cấp, thứ hạng
+6-406|导弹|tên lửa (dẫn đường)
+6-409|导向|định hướng, dẫn hướng
+6-414|得力|đắc lực, có năng lực
+6-415|得天独厚|được thiên nhiên ưu đãi
+6-416|得罪|đắc tội, làm mất lòng
+6-420|登录|đăng nhập; đăng ký
+6-425|抵达|đến nơi, tới
+6-428|地步|mức độ, tình cảnh
+6-429|地道|chính gốc, chuẩn; địa đạo
+6-433|颠簸|xóc nảy, tròng trành
+6-440|惦记|nhớ đến, canh cánh trong lòng
+6-448|盯|nhìn chằm chằm
+6-454|东道主|chủ nhà (nơi đăng cai)
+6-457|栋|tòa (lượng từ cho nhà)
+6-458|动荡|biến động, bất ổn
+6-459|动机|động cơ (lý do hành động)
+6-460|冻结|đóng băng; phong tỏa (tài sản)
+6-465|动手|ra tay; bắt tay vào làm
+6-466|动态|động thái, tình hình diễn biến
+6-469|兜|túi; đi vòng
+6-478|杜绝|chấm dứt, ngăn chặn triệt để
+6-480|端午节||Duānwǔjié
+6-481|端正|ngay ngắn, đoan chính; chấn chỉnh
+6-495|兑现|đổi ra tiền mặt; thực hiện (lời hứa)
+6-502|额外|thêm, ngoài mức quy định
+6-509|二氧化碳|khí CO₂ (carbon dioxide)
+6-512|发呆|ngẩn người, đờ ra
+6-514|发火|nổi giận; bắt lửa
+6-521|发育|phát dục, phát triển (cơ thể)
+6-523|番|phen, lượt, hồi (lượng từ)
+6-524|翻|lật, giở; vượt (núi); tăng gấp đôi
+6-536|反面|mặt trái, mặt sau
+6-541|范畴|phạm trù
+6-542|泛滥|tràn lan; (nước) tràn bờ
+6-543|贩卖|buôn bán (thường là phi pháp)
+6-551|防治|phòng ngừa và điều trị
+6-559|飞跃|nhảy vọt, tiến vượt bậc
+6-567|分寸|chừng mực
+6-569|分红|chia cổ tức, chia lợi nhuận
+6-570|分解|phân giải, phân hủy
+6-581|分量|trọng lượng, sức nặng
+6-584|风度|phong độ, phong thái
+6-588|丰满|đầy đặn, nở nang
+6-589|风气|nếp sống, phong khí (xã hội)
+6-594|风土人情|phong thổ và tập quán địa phương
+6-596|逢|gặp, gặp dịp
+6-601|敷衍|làm qua loa, chiếu lệ
+6-602|幅度|biên độ, mức độ
+6-605|俘虏|tù binh; bắt làm tù binh
+6-606|服气|chịu phục, tâm phục
+6-607|福气|phúc khí, có phúc
+6-612|腐朽|mục nát, thối nát
+6-614|俯仰|cúi và ngẩng, cử chỉ
+6-617|负担|gánh nặng; gánh vác
+6-619|附和|phụ họa, hùa theo
+6-620|复活|sống lại, phục sinh
+6-621|附件|tệp đính kèm, phụ kiện
+6-622|附属|trực thuộc, phụ thuộc
+6-625|赋予|giao phó, trao cho
+6-629|盖章|đóng dấu
+6-632|干扰|quấy nhiễu, gây nhiễu
+6-638|干劲|hăng hái, nhiệt huyết làm việc
+6-640|刚刚|vừa mới
+6-643|港湾|bến cảng, vịnh
+6-644|岗位|cương vị, vị trí công việc
+6-648|高峰|đỉnh cao, giờ cao điểm
+6-650|高明|cao siêu, tài giỏi
+6-652|高涨|dâng cao, tăng vọt
+6-653|稿件|bản thảo
+6-655|告诫|răn bảo, cảnh báo
+6-658|疙瘩|mụn, cục u; khúc mắc
+6-660|隔阂|khoảng cách, xa cách (tình cảm)
+6-661|格局|cục diện, bố cục
+6-663|格式|định dạng, quy cách
+6-664|各抒己见|ai nấy tự nêu ý kiến của mình
+6-669|跟随|đi theo
+6-672|耕地|đất canh tác; cày ruộng
+6-675|公安局|công an, cục công an
+6-679|工夫|thời gian (rảnh); công sức
+6-685|功课|bài vở, bài học
+6-690|公然|ngang nhiên, trắng trợn
+6-691|公认|được mọi người công nhận
+6-703|钩子|cái móc
+6-704|构思|lên ý tưởng, cấu tứ
+6-708|姑且|tạm thời, tạm cứ
+6-722|拐杖|gậy chống, ba toong
+6-723|官方|phía chính phủ, chính thức
+6-728|贯彻|quán triệt, thực hiện triệt để
+6-731|光彩|vẻ rực rỡ; vẻ vang
+6-740|归纳|quy nạp, tổng kết
+6-741|规章|quy chế, nội quy
+6-745|棍棒|gậy gộc, côn
+6-747|国务院|Quốc vụ viện (chính phủ Trung Quốc)
+6-754|过问|hỏi đến, can dự
+6-755|过瘾|đã đời, thỏa thích
+6-756|过于|quá, quá mức
+6-757|嗨|này, ôi (thán từ gọi, ngạc nhiên)
+6-761|寒暄|chào hỏi xã giao
+6-764|捍卫|bảo vệ, giữ gìn
+6-766|行列|hàng ngũ
+6-768|航行|đi (bằng tàu, máy bay), di chuyển
+6-769|豪迈|hào hùng, phóng khoáng
+6-775|呵|a, ồ (tiếng kêu ngạc nhiên); hà hơi
+6-777|合并|hợp nhất, sáp nhập
+6-780|合伙|hùn vốn, chung nhau làm
+6-787|嘿|này, ê (thán từ)
+6-788|痕迹|dấu vết, vết tích
+6-789|狠心|nhẫn tâm; hạ quyết tâm
+6-790|恨不得|chỉ muốn, ước gì có thể… ngay
+6-792|哄|dỗ dành; lừa, dối|hǒng
+6-793|烘|sấy, hong khô; nướng
+6-797|洪水|lũ lụt, nước lũ
+6-802|后顾之忧|nỗi lo về sau, nỗi lo hậu phương
+6-805|候选|ứng cử, được đề cử
+6-806|忽略|bỏ qua, sơ suất
+6-818|话筒|micro; ống nghe điện thoại
+6-819|化验|xét nghiệm
+6-820|化妆|trang điểm
+6-823|环节|khâu, mắt xích
+6-824|还原|khôi phục nguyên trạng, hoàn nguyên
+6-825|缓和|dịu đi, làm dịu
+6-832|恍然大悟|chợt hiểu ra, bừng tỉnh ngộ
+6-834|挥霍|tiêu xài hoang phí
+6-837|回顾|nhìn lại, hồi tưởng
+6-838|回收|thu hồi, tái chế
+6-841|汇报|báo cáo
+6-852|火箭|tên lửa, hỏa tiễn
+6-854|火药|thuốc súng, thuốc nổ
+6-857|基地|căn cứ, cơ sở
+6-858|机动|cơ động, linh hoạt; chạy bằng máy
+6-863|基金|quỹ
+6-867|激情|nhiệt huyết, đam mê
+6-870|基因|gen
+6-872|机智|nhanh trí, cơ trí
+6-878|急功近利|ham lợi ích trước mắt
+6-881|急剧|nhanh chóng, đột ngột
+6-882|急切|nóng lòng, gấp gáp
+6-884|极限|giới hạn, cực hạn
+6-886|急于求成|nóng vội muốn thành công
+6-887|及早|càng sớm càng tốt, kịp sớm
+6-895|季军|giải ba, hạng ba
+6-897|技巧|kỹ xảo, kỹ thuật
+6-898|寄托|gửi gắm
+6-899|继往开来|kế thừa quá khứ, mở lối tương lai
+6-902|纪要|biên bản tóm tắt
+6-904|家常|chuyện thường ngày trong nhà
+6-906|家伙|gã, thằng cha; đồ, dụng cụ
+6-908|家属|người nhà, thân nhân
+6-909|佳肴|món ngon
+6-910|家喻户晓|nhà nhà đều biết
+6-916|尖端|mũi nhọn; tiên tiến nhất
+6-919|坚韧|bền bỉ, dẻo dai
+6-920|坚实|vững chắc
+6-922|坚硬|cứng, rắn chắc
+6-924|兼职|việc làm thêm, bán thời gian; kiêm chức
+6-925|拣|chọn, lựa; nhặt
+6-934|鉴别|phân biệt, giám định
+6-938|间隔|khoảng cách, quãng ngắt
+6-945|见义勇为|thấy việc nghĩa hăng hái làm
+6-952|奖赏|ban thưởng, phần thưởng
+6-953|降临|giáng lâm, buông xuống
+6-954|交叉|giao nhau, đan chéo
+6-955|交代|bàn giao, dặn dò; khai báo
+6-958|娇气|yếu đuối, õng ẹo; dễ hỏng
+6-959|交涉|thương lượng, can thiệp
+6-965|较量|đọ sức, so tài
+6-966|教养|sự giáo dưỡng, phép tắc lịch sự
+6-968|阶层|tầng lớp
+6-969|揭发|tố giác, vạch trần
+6-971|揭露|vạch trần, phơi bày
+6-975|结晶|kết tinh; thành quả
+6-977|结算|kết toán, thanh toán
+6-978|截至|tính đến
+6-984|解体|tan rã, giải thể
+6-985|戒备|canh phòng, đề phòng
+6-986|借鉴|tham khảo, rút kinh nghiệm
+6-988|借助|nhờ vào, dựa vào
+6-989|津津有味|say sưa, ngon lành
+6-995|锦绣前程|tiền đồ xán lạn
+6-996|进而|tiến tới, rồi sau đó
+6-1003|劲头|sức lực; hăng hái
+6-1005|茎|thân cây, cuống
+6-1011|兢兢业业|cần cù cẩn trọng, tận tụy
+6-1020|精益求精|đã giỏi còn muốn giỏi hơn
+6-1022|井|giếng
+6-1026|境界|cảnh giới, trình độ
+6-1027|敬礼|chào (kiểu nhà binh), cúi chào kính cẩn
+6-1028|竞赛|thi đua, thi đấu
+6-1031|纠纷|tranh chấp
+6-1032|纠正|uốn nắn, sửa cho đúng
+6-1033|酒精|cồn
+6-1035|就近|ở gần đó, tiện gần
+6-1036|就业|có việc làm, đi làm
+6-1050|举世瞩目|cả thế giới chú ý
+6-1051|举足轻重|có vai trò quyết định, quan trọng
+6-1052|剧本|kịch bản
+6-1062|开采|khai thác (mỏ)
+6-1063|开除|đuổi (học, việc), khai trừ
+6-1064|开阔|rộng rãi, thoáng đãng; mở mang
+6-1067|开辟|mở ra, khai phá
+6-1069|开拓|khai phá, mở rộng
+6-1076|看来|xem ra, có vẻ
+6-1078|慷慨|hào phóng; khảng khái
+6-1083|靠拢|xích lại gần
+6-1085|颗粒|hạt, viên nhỏ
+6-1086|科目|môn học
+6-1087|可观|đáng kể
+6-1096|啃|gặm
+6-1099|空洞|rỗng tuếch, sáo rỗng
+6-1100|空前绝后|có một không hai, trước nay chưa từng có
+6-1102|空虚|trống rỗng, trống trải
+6-1103|孔|lỗ
+6-1108|口气|giọng điệu, khẩu khí
+6-1111|口音|giọng (vùng miền)
+6-1114|苦尽甘来|khổ tận cam lai, hết khổ đến sướng
+6-1115|挎|khoác, đeo (trên tay, vai)
+6-1116|跨|bước qua, vượt; bắc qua
+6-1128|捆绑|trói, buộc
+6-1133|喇叭|kèn; còi, loa
+6-1138|狼狈|nhếch nhác, thảm hại
+6-1140|捞|vớt, mò
+6-1142|牢固|vững chắc, chắc chắn
+6-1143|牢骚|lời than phiền, bất mãn
+6-1153|理睬|để ý đến, đếm xỉa
+6-1154|里程碑|cột mốc, dấu mốc
+6-1156|理所当然|đương nhiên, lẽ dĩ nhiên
+6-1157|理直气壮|có lý nên tự tin, hùng hồn
+6-1158|理智|lý trí
+6-1161|利害|lợi và hại
+6-1165|力所能及|trong khả năng của mình
+6-1167|力图|cố gắng, ra sức
+6-1176|连锁|chuỗi, dây chuyền
+6-1193|领会|lĩnh hội, hiểu rõ
+6-1199|溜|chuồn, lẻn đi; trượt
+6-1202|流露|bộc lộ, để lộ
+6-1204|留念|lưu niệm, giữ làm kỷ niệm
+6-1206|流通|lưu thông, thông thoáng
+6-1209|垄断|độc quyền, lũng đoạn
+6-1211|搂|ôm (vào lòng)
+6-1218|啰唆|lắm lời, lằng nhằng, rườm rà
+6-1221|落实|thực hiện, làm cho chắc chắn
+6-1224|履行|thực hiện, thi hành (nghĩa vụ)
+6-1225|掠夺|cướp đoạt
+6-1227|麻痹|tê liệt; lơ là, chủ quan
+6-1228|麻木|tê; đờ đẫn, vô cảm
+6-1229|麻醉|gây mê, gây tê
+6-1230|码头|bến tàu, bến cảng
+6-1231|嘛|mà, đi mà (trợ từ ngữ khí)
+6-1239|漫画|truyện tranh, tranh biếm họa
+6-1248|枚|chiếc, tấm (lượng từ cho huy chương, tem…)
+6-1249|媒介|môi giới, vật trung gian, phương tiện
+6-1255|门诊|khám ngoại trú
+6-1256|蒙|che, trùm, bịt; (mēng) lừa bịp|méng
+6-1257|萌芽|nảy mầm; mầm mống
+6-1260|眯|nheo mắt, lim dim
+6-1262|迷惑|mê hoặc; bối rối, hoang mang
+6-1263|弥漫|tràn ngập, lan tỏa
+6-1265|迷失|lạc lối, lạc mất
+6-1268|密封|bịt kín, niêm phong
+6-1271|勉强|miễn cưỡng, gắng gượng; ép buộc
+6-1273|面貌|diện mạo, bộ mặt
+6-1275|描绘|miêu tả, vẽ nên
+6-1283|敏锐|nhạy bén, sắc sảo
+6-1285|名额|số suất, chỉ tiêu
+6-1286|名副其实|danh xứng với thực
+6-1287|明明|rõ ràng là
+6-1292|摩擦|ma sát; va chạm, xích mích
+6-1295|磨合|chạy rà; hòa hợp dần
+6-1296|模式|mô hình, khuôn mẫu
+6-1300|莫名其妙|khó hiểu, không hiểu ra sao
+6-1310|纳闷儿|thắc mắc, khó hiểu
+6-1312|难得|hiếm có, khó có được
+6-1313|难堪|khó chịu nổi; bẽ mặt, khó xử
+6-1315|难能可贵|đáng quý, hiếm có đáng trân trọng
+6-1317|内涵|nội hàm; chiều sâu nội tâm
+6-1318|内幕|nội tình, chuyện hậu trường
+6-1323|年度|năm, hằng năm (tài chính, học)
+6-1324|捏|nhón, véo; nặn
+6-1326|凝固|đông lại, đông cứng
+6-1328|凝视|nhìn chăm chú
+6-1332|扭转|xoay chuyển, xoay lại
+6-1333|浓厚|đậm đặc, nồng hậu
+6-1336|挪|dịch, dời
+6-1342|趴|nằm sấp
+6-1343|排斥|bài xích
+6-1346|徘徊|đi đi lại lại; do dự; dao động
+6-1354|抛弃|vứt bỏ, ruồng bỏ
+6-1361|盆地|bồn địa, lòng chảo
+6-1362|烹饪|nấu nướng
+6-1363|捧|bưng, nâng (hai tay); tâng bốc
+6-1369|疲倦|mệt mỏi
+6-1373|偏差|sai lệch
+6-1376|偏偏|cứ, khăng khăng; lại đúng (lúc)
+6-1382|拼命|liều mạng; ra sức
+6-1388|品德|phẩm chất đạo đức
+6-1390|品质|phẩm chất; chất lượng
+6-1391|平凡|bình thường, bình dị
+6-1394|平面|mặt phẳng
+6-1398|屏障|bức chắn, lá chắn
+6-1400|泼|hắt, tạt; đanh đá
+6-1401|颇|khá, rất
+6-1402|迫不及待|nóng lòng không đợi được
+6-1405|魄力|sự quyết đoán, bản lĩnh
+6-1421|旗帜|lá cờ, ngọn cờ
+6-1427|起哄|hùa nhau trêu chọc, làm ồn
+6-1429|启示|gợi mở, bài học rút ra
+6-1430|启事|thông báo, cáo thị
+6-1432|岂有此理|sao lại có lý đó được, thật quá đáng
+6-1433|起源|khởi nguồn, nguồn gốc
+6-1439|气魄|khí phách
+6-1440|气色|sắc mặt, thần sắc
+6-1442|气味|mùi
+6-1444|气压|áp suất không khí, khí áp
+6-1445|掐|véo, bấm, ngắt
+6-1447|恰到好处|vừa đúng, vừa phải
+6-1448|恰巧|vừa hay, đúng lúc
+6-1449|洽谈|đàm phán, bàn bạc
+6-1453|迁就|nhân nhượng, chiều theo
+6-1454|签署|ký (văn kiện)
+6-1462|潜移默化|thay đổi dần một cách vô hình
+6-1463|谴责|lên án
+6-1466|抢救|cấp cứu, cứu gấp
+6-1478|氢|hydro (hiđrô)
+6-1479|清澈|trong vắt
+6-1484|清理|dọn dẹp, thanh lý
+6-1490|清真|thuộc Hồi giáo, halal
+6-1492|情节|tình tiết, cốt truyện
+6-1500|丘陵|đồi núi thấp, gò đồi
+6-1504|曲折|quanh co, khúc khuỷu; trắc trở
+6-1506|渠道|kênh, con đường; kênh mương
+6-1507|取缔|cấm, dẹp bỏ
+6-1509|趣味|sự thú vị, hứng thú
+6-1514|拳头|nắm đấm
+6-1516|权益|quyền lợi, quyền và lợi ích
+6-1517|犬|chó
+6-1525|确信|tin chắc
+6-1527|染|nhuộm; nhiễm (bệnh, thói xấu)
+6-1530|扰乱|quấy rối, làm rối loạn
+6-1532|热泪盈眶|nước mắt lưng tròng, rưng rưng xúc động
+6-1533|热门|hot, được ưa chuộng
+6-1537|人工|nhân tạo; sức người, thủ công
+6-1538|人家|người ta, người khác; tôi (làm nũng)
+6-1549|任性|tùy hứng, ngang bướng
+6-1551|任重道远|trách nhiệm nặng nề, đường còn dài
+6-1558|容器|đồ đựng, vật chứa
+6-1561|揉|xoa, dụi; nhào (bột)
+6-1564|若干|một số, một vài
+6-1566|腮|má
+6-1568|散文|văn xuôi, tản văn
+6-1570|丧失|mất, đánh mất
+6-1577|闪烁|lấp lánh, nhấp nháy; úp mở
+6-1581|商标|nhãn hiệu, thương hiệu
+6-1582|伤脑筋|đau đầu, hóc búa
+6-1587|上游|thượng nguồn, thượng du
+6-1588|梢|ngọn (cây), đầu mút
+6-1589|捎|mang hộ, tiện thể đem theo
+6-1590|哨|còi; trạm gác
+6-1593|设立|thành lập, thiết lập
+6-1594|社区|cộng đồng, khu dân cư
+6-1595|摄取|hấp thụ, nạp vào (dinh dưỡng)
+6-1596|摄氏度|độ C (Celsius)
+6-1597|设想|hình dung, giả định; ý tưởng
+6-1598|设置|đặt, lắp đặt, thiết lập
+6-1601|深沉|sâu lắng, thâm trầm
+6-1602|深情厚谊|tình sâu nghĩa nặng
+6-1606|神气|vẻ mặt; hãnh diện, vênh váo
+6-1607|神情|vẻ mặt, thần thái
+6-1608|神色|sắc mặt, thần sắc
+6-1609|神圣|thiêng liêng, thần thánh
+6-1611|神仙|thần tiên, tiên
+6-1619|生存|sinh tồn, sống còn
+6-1620|生机|sức sống; cơ hội sống
+6-1624|生疏|lạ lẫm; mai một, không thạo
+6-1628|生锈|gỉ sét, han gỉ
+6-1631|省会|tỉnh lỵ, thủ phủ của tỉnh
+6-1632|盛产|sản xuất nhiều, sản vật dồi dào
+6-1635|盛情|thịnh tình, tình cảm nồng hậu
+6-1638|施加|gây (áp lực, ảnh hưởng)
+6-1640|失误|sơ suất, sai sót
+6-1641|施展|thi thố, phát huy (tài năng)
+6-1648|时而|lúc thì, đôi khi
+6-1650|实惠|thiết thực, có lợi; lợi ích thực tế
+6-1655|实事求是|thực sự cầu thị, tôn trọng thực tế
+6-1659|十足|đầy đủ, mười phần
+6-1661|势必|tất phải, chắc chắn sẽ
+6-1662|世代|đời đời, nhiều đời
+6-1663|示范|làm mẫu
+6-1664|释放|thả ra; phóng thích, giải phóng (năng lượng)
+6-1666|事故|tai nạn, sự cố
+6-1667|事迹|sự tích, thành tích (việc làm nổi bật)
+6-1668|事件|sự kiện, vụ việc
+6-1675|示威|biểu tình, thị uy
+6-1678|事项|mục, điều khoản, việc cần lưu ý
+6-1679|试验|thử nghiệm, thí nghiệm
+6-1680|视野|tầm nhìn, tầm mắt
+6-1684|收藏|sưu tầm, cất giữ
+6-1686|收益|lợi ích, thu lợi
+6-1687|收音机|máy thu thanh, radio
+6-1694|受罪|chịu khổ, chịu tội
+6-1700|书面|bằng văn bản
+6-1701|数|đếm; kể ra (so sánh thì nhất là)
+6-1704|数额|số tiền, số lượng
+6-1708|耍|chơi đùa; giở trò
+6-1712|涮火锅|ăn lẩu, nhúng lẩu
+6-1714|爽快|sảng khoái; thẳng thắn, mau mắn
+6-1723|斯文|nho nhã, lịch sự
+6-1725|私自|tự ý, lén lút làm
+6-1730|耸|cao vút; nhún (vai)
+6-1731|艘|chiếc (lượng từ cho tàu, thuyền)
+6-1733|苏醒|tỉnh lại
+6-1735|素食主义|chủ nghĩa ăn chay, lối sống ăn chay
+6-1737|塑造|nặn, tạc; xây dựng (hình tượng)
+6-1738|素质|tố chất, phẩm chất
+6-1740|算数|giữ lời, có hiệu lực
+6-1749|索性|dứt khoát, quách
+6-1751|踏实|vững vàng, thiết thực; yên tâm
+6-1752|台风|bão
+6-1753|泰斗|bậc thầy, cây đại thụ (trong ngành)
+6-1754|太空|vũ trụ, không gian
+6-1757|摊儿|sạp hàng, quầy hàng
+6-1760|坦白|thẳng thắn; khai thật
+6-1767|掏|móc ra, lấy ra
+6-1768|滔滔不绝|thao thao bất tuyệt
+6-1771|淘汰|loại bỏ, đào thải
+6-1774|特定|đặc định, nhất định, riêng
+6-1775|特色|nét đặc sắc, đặc trưng
+6-1776|提拔|đề bạt, cất nhắc
+6-1779|提示|gợi ý, nhắc nhở
+6-1781|体谅|thông cảm, hiểu cho
+6-1782|体面|thể diện; tươm tất, sang trọng
+6-1785|天伦之乐|niềm vui sum họp gia đình
+6-1792|挑剔|bắt bẻ, kén chọn
+6-1793|调和|hòa giải; hài hòa; pha trộn
+6-1794|调剂|điều tiết, thay đổi cho cân bằng
+6-1795|调节|điều tiết, điều chỉnh
+6-1798|条理|sự mạch lạc, ngăn nắp
+6-1801|挑拨|xúi giục, chia rẽ
+6-1802|挑衅|khiêu khích, gây hấn
+6-1803|跳跃|nhảy
+6-1804|停泊|neo đậu, cập bến
+6-1807|亭子|đình nghỉ mát, chòi
+6-1808|挺拔|cao thẳng, hiên ngang
+6-1810|通俗|thông tục, dễ hiểu
+6-1811|通用|dùng chung, thông dụng
+6-1816|统筹兼顾|tính toán chung, lo liệu mọi mặt
+6-1819|投机|đầu cơ; tâm đầu ý hợp
+6-1823|秃|hói, trọc
+6-1825|图案|hoa văn, họa tiết
+6-1826|徒弟|học trò, đồ đệ
+6-1829|土壤|đất, thổ nhưỡng
+6-1831|团体|đoàn thể, tập thể
+6-1835|推理|suy lý, suy luận
+6-1836|推论|suy luận; kết luận rút ra
+6-1837|推销|chào hàng, tiếp thị
+6-1839|脱离|thoát ly, tách khỏi
+6-1842|妥当|thỏa đáng, ổn thỏa
+6-1843|妥善|ổn thỏa, chu đáo
+6-1850|哇|oa, wow (thán từ)
+6-1851|歪曲|xuyên tạc, bóp méo
+6-1853|外行|người ngoài nghề, không chuyên
+6-1854|外界|bên ngoài, thế giới bên ngoài
+6-1856|丸|viên (thuốc, thịt)
+6-1857|完备|đầy đủ, hoàn bị
+6-1859|顽固|ngoan cố, bảo thủ
+6-1860|玩弄|đùa giỡn, lợi dụng
+6-1867|往常|thường ngày, mọi khi
+6-1870|妄想|vọng tưởng, hoang tưởng
+6-1872|威风|oai phong
+6-1878|违背|làm trái, vi phạm
+6-1881|为难|khó xử; làm khó
+6-1882|为期|kéo dài, trong thời hạn
+6-1885|维修|bảo dưỡng, sửa chữa
+6-1890|未免|có phần hơi, e là quá
+6-1896|文凭|bằng cấp, văn bằng
+6-1897|文物|hiện vật, di vật văn hóa
+6-1898|文献|văn hiến, tư liệu
+6-1899|文雅|tao nhã, nho nhã
+6-1901|问世|ra mắt, ra đời (tác phẩm, sản phẩm)
+6-1903|乌黑|đen nhánh, đen kịt
+6-1904|污蔑|vu khống, bôi nhọ
+6-1905|诬陷|vu oan, hãm hại
+6-1907|无偿|miễn phí, không lấy tiền
+6-1909|无从|không biết từ đâu, không có cách nào
+6-1910|无动于衷|thờ ơ, không mảy may xúc động
+6-1912|无精打采|ủ rũ, không có tinh thần
+6-1913|无可奉告|miễn bình luận, không có gì để nói
+6-1915|无赖|vô lại, kẻ vô lại
+6-1917|无能为力|lực bất tòng tâm, bất lực
+6-1925|武装|vũ trang; trang bị vũ khí
+6-1931|务实|thực tế, thiết thực
+6-1933|溪|con suối
+6-1936|吸取|hấp thụ; rút ra (bài học)
+6-1939|夕阳|mặt trời lặn, tà dương
+6-1940|媳妇|con dâu; vợ
+6-1949|霞|ráng (chiều, sớm)
+6-1952|狭窄|chật hẹp
+6-1956|鲜明|rõ rệt; tươi sáng
+6-1957|掀起|dấy lên; lật mở
+6-1959|纤维|sợi, chất xơ
+6-1960|弦|dây đàn, dây cung
+6-1961|嫌|chê, ngại
+6-1962|闲话|chuyện phiếm; lời đàm tiếu
+6-1965|嫌疑|sự tình nghi, hiềm nghi
+6-1972|陷入|rơi vào, sa vào
+6-1976|相等|bằng nhau
+6-1978|镶嵌|khảm, gắn
+6-1980|乡镇|xã và thị trấn
+6-1983|响应|hưởng ứng
+6-1984|巷|ngõ, hẻm
+6-1985|项|hạng mục, điều (lượng từ)
+6-1986|向导|người dẫn đường
+6-1988|向往|khao khát, hướng tới
+6-1996|小心翼翼|cẩn thận từng li từng tí
+6-1999|效益|hiệu quả, lợi ích
+6-2002|协商|hiệp thương, bàn bạc
+6-2004|协助|giúp đỡ, hỗ trợ
+6-2008|泄露|tiết lộ, rò rỉ
+6-2009|泄气|nản lòng, xì hơi
+6-2011|心得|điều tâm đắc, kinh nghiệm rút ra
+6-2015|辛勤|cần cù, siêng năng
+6-2017|心态|tâm thái, tâm lý
+6-2018|心疼|xót, thương xót; tiếc
+6-2019|欣慰|vui mừng, được an ủi
+6-2022|心眼儿|đáy lòng; bụng dạ; lòng đa nghi
+6-2029|兴高采烈|hớn hở, phấn khởi
+6-2033|形态|hình thái, hình dạng
+6-2036|幸好|may mà
+6-2042|胸怀|lòng dạ, tấm lòng rộng mở
+6-2044|胸膛|lồng ngực
+6-2046|羞耻|xấu hổ, nhục nhã
+6-2050|修养|sự tu dưỡng, trình độ; hàm dưỡng
+6-2053|虚假|giả dối, hư giả
+6-2057|须知|điều cần biết; nên biết rằng
+6-2059|酗酒|nghiện rượu, say sưa
+6-2063|宣扬|tuyên truyền, quảng bá
+6-2066|悬念|sự hồi hộp, tình tiết gay cấn; lo nhớ
+6-2071|削弱|làm suy yếu, suy yếu
+6-2075|雪上加霜|họa vô đơn chí, đã khó lại càng khó
+6-2077|熏陶|hun đúc, ảnh hưởng dần (tốt)
+6-2085|压缩|nén; cắt giảm
+6-2086|压抑|kìm nén, ức chế; ngột ngạt
+6-2087|压榨|ép; bóc lột
+6-2088|压制|chèn ép, kìm hãm
+6-2090|烟花爆竹|pháo hoa và pháo nổ
+6-2091|淹没|nhấn chìm, ngập
+6-2093|严寒|rét buốt, giá rét
+6-2094|严禁|nghiêm cấm
+6-2095|严峻|nghiêm trọng, gay go
+6-2098|严密|chặt chẽ, kín kẽ
+6-2099|延期|hoãn lại, dời ngày; gia hạn
+6-2101|延伸|kéo dài, vươn ra
+6-2102|岩石|nham thạch, đá
+6-2103|延续|tiếp diễn, kéo dài
+6-2104|演变|diễn biến, biến đổi
+6-2105|掩盖|che đậy, che phủ
+6-2106|眼光|ánh mắt; con mắt (nhìn nhận), tầm nhìn
+6-2107|掩护|yểm hộ, che chở
+6-2109|眼色|cái nháy mắt ra hiệu, ánh mắt
+6-2110|眼神|ánh mắt
+6-2113|眼下|trước mắt, hiện giờ
+6-2114|演绎|diễn dịch, suy diễn; thể hiện
+6-2116|验收|nghiệm thu
+6-2118|验证|kiểm chứng, xác minh
+6-2121|摇摆|đung đưa, dao động
+6-2122|摇滚|rock, nhạc rock
+6-2125|谣言|tin đồn (nhảm)
+6-2130|要命|chết người; kinh khủng, cực kỳ
+6-2133|野蛮|dã man
+6-2136|一度|đã có một thời; một lần
+6-2145|一律|nhất loạt; giống nhau
+6-2146|一目了然|nhìn qua là hiểu ngay
+6-2147|一如既往|trước sau như một, như trước
+6-2149|一丝不苟|tỉ mỉ, không chút cẩu thả
+6-2151|一向|luôn luôn, xưa nay
+6-2152|一再|nhiều lần, hết lần này đến lần khác
+6-2153|遗产|di sản, tài sản thừa kế
+6-2157|仪器|máy móc, dụng cụ (khoa học)
+6-2158|遗失|đánh mất, thất lạc
+6-2159|仪式|nghi thức, nghi lễ
+6-2161|以免|để tránh, kẻo
+6-2164|以致|đến nỗi, dẫn đến (hậu quả xấu)
+6-2167|异常|khác thường; vô cùng
+6-2168|毅力|nghị lực
+6-2169|意料|dự liệu, dự đoán
+6-2170|毅然|kiên quyết, dứt khoát
+6-2173|意味着|có nghĩa là
+6-2176|抑制|kìm nén, ức chế
+6-2178|音响|dàn âm thanh, loa đài
+6-2185|隐私|chuyện riêng tư
+6-2187|隐约|lờ mờ, thấp thoáng
+6-2193|迎面|trước mặt, ngược chiều
+6-2194|荧屏|màn hình (tivi)
+6-2195|应酬|xã giao, tiếp khách
+6-2198|庸俗|dung tục, tầm thường
+6-2201|涌现|xuất hiện hàng loạt
+6-2202|勇于|dám, can đảm
+6-2205|用户|người dùng, khách hàng sử dụng
+6-2206|优胜劣汰|mạnh thắng yếu thua, đào thải
+6-2208|优异|xuất sắc, ưu tú
+6-2209|忧郁|u sầu, buồn bã
+6-2211|油腻|nhiều dầu mỡ, ngấy
+6-2213|犹如|giống như
+6-2214|有条不紊|đâu ra đấy, có trật tự
+6-2215|诱惑|cám dỗ, quyến rũ
+6-2216|幼稚|ấu trĩ, non nớt
+6-2219|愚昧|ngu muội, dốt nát
+6-2221|与日俱增|ngày một tăng
+6-2222|羽绒服|áo phao lông vũ
+6-2223|予以|cho, dành cho (sự ủng hộ, xem xét…)
+6-2224|愈|càng (… càng …); khỏi bệnh
+6-2227|预期|dự kiến, mong đợi
+6-2230|欲望|ham muốn, dục vọng
+6-2231|预先|trước, từ trước
+6-2232|预言|tiên đoán, lời tiên tri
+6-2233|寓言|truyện ngụ ngôn
+6-2235|冤枉|oan uổng; đổ oan
+6-2239|圆满|viên mãn, tốt đẹp
+6-2240|源泉|nguồn, suối nguồn
+6-2242|元首|nguyên thủ (quốc gia)
+6-2249|蕴藏|tiềm tàng, chứa đựng
+6-2250|酝酿|ủ men; ấp ủ, chuẩn bị
+6-2251|运算|phép tính, tính toán
+6-2253|孕育|thai nghén, ấp ủ
+6-2257|咋|sao, thế nào (khẩu ngữ)
+6-2258|灾难|tai họa, thảm họa
+6-2259|栽培|trồng trọt; vun trồng, bồi dưỡng
+6-2261|在乎|để ý, bận tâm
+6-2262|再接再厉|tiếp tục cố gắng hơn nữa
+6-2263|在意|để ý, để tâm
+6-2264|攒|tích cóp, dành dụm
+6-2266|赞叹|khen ngợi, tán thưởng
+6-2270|遭受|chịu, gặp phải (thiệt hại)
+6-2271|糟蹋|lãng phí, làm hỏng; chà đạp
+6-2273|遭遇|gặp phải; cảnh ngộ
+6-2275|造型|tạo hình, kiểu dáng
+6-2277|责怪|trách móc, trách
+6-2281|渣|cặn, bã, vụn
+6-2282|扎|đâm, chích; cắm
+6-2288|沾光|hưởng ké, thơm lây
+6-2289|瞻仰|chiêm ngưỡng, viếng
+6-2291|展示|trưng bày, thể hiện
+6-2292|展望|nhìn về tương lai, triển vọng
+6-2293|展现|bày ra, thể hiện
+6-2300|战役|chiến dịch, trận đánh
+6-2301|占有|chiếm hữu, chiếm giữ
+6-2303|长辈|bậc trên, trưởng bối
+6-2305|帐篷|lều, trại
+6-2307|招收|tuyển, chiêu sinh
+6-2309|着迷|say mê, mê mẩn
+6-2312|照样|vẫn như thường, y như cũ
+6-2314|照应|chăm nom; phối hợp, hô ứng
+6-2316|折腾|giày vò, làm khổ; trở mình; làm đi làm lại
+6-2317|折|gấp; bẻ gãy; giảm giá
+6-2318|折磨|dày vò, hành hạ
+6-2324|珍珠|ngọc trai, trân châu
+6-2328|振奋|phấn chấn, làm phấn chấn
+6-2329|震惊|kinh ngạc, chấn động
+6-2338|争气|cố gắng cho nở mày nở mặt
+6-2339|征收|trưng thu, thu (thuế)
+6-2340|争先恐后|tranh nhau lên trước, chen nhau
+6-2341|争议|tranh cãi, tranh luận
+6-2343|挣扎|vùng vẫy, vật lộn
+6-2347|正规|chính quy
+6-2349|正气|chính khí, khí chất ngay thẳng
+6-2351|证实|chứng thực, xác nhận
+6-2352|证书|giấy chứng nhận, chứng chỉ
+6-2361|支流|sông nhánh, chi lưu
+6-2363|支援|chi viện, hỗ trợ
+6-2366|值班|trực, trực ban
+6-2367|直播|phát sóng trực tiếp, livestream
+6-2375|指令|chỉ thị, lệnh
+6-2378|指望|trông mong, trông cậy
+6-2380|治安|trị an, an ninh trật tự
+6-2381|制裁|trừng phạt, chế tài
+6-2382|致辞|đọc diễn văn, phát biểu chào mừng
+6-2383|制订|lập ra, soạn thảo (kế hoạch)
+6-2385|治理|quản lý, cai trị; xử lý, cải tạo
+6-2386|智力|trí lực, trí tuệ
+6-2388|滞留|ứ đọng, mắc kẹt lại
+6-2389|智能|trí năng; thông minh (thiết bị)
+6-2392|致使|khiến cho, dẫn đến
+6-2393|制约|kiềm chế, hạn chế
+6-2394|制止|ngăn chặn, chặn lại
+6-2396|终点|điểm cuối, đích
+6-2398|终究|suy cho cùng, cuối cùng
+6-2402|忠实|trung thành; trung thực
+6-2405|终止|chấm dứt, đình chỉ
+6-2411|州|bang, châu (đơn vị hành chính)
+6-2415|周密|chu đáo, chặt chẽ
+6-2416|周年|(tròn) năm, kỷ niệm
+6-2419|周转|quay vòng, luân chuyển (vốn)
+6-2422|株|cây, gốc (lượng từ)
+6-2424|逐年|từng năm, năm này qua năm khác
+6-2426|主办|đứng ra tổ chức
+6-2428|主管|phụ trách; người phụ trách
+6-2429|主流|xu hướng chính, chủ lưu
+6-2437|铸造|đúc (kim loại)
+6-2442|拽|kéo, lôi
+6-2443|专长|sở trường, chuyên môn
+6-2444|专程|đi riêng (vì việc gì), cất công đi
+6-2445|专科|chuyên khoa; hệ cao đẳng
+6-2446|专利|bằng sáng chế, độc quyền sáng chế
+6-2451|转移|chuyển dời, di chuyển
+6-2452|转折|bước ngoặt, chuyển ngoặt
+6-2458|幢|tòa, ngôi (lượng từ cho nhà)
+6-2465|琢磨|suy ngẫm, nghiền ngẫm
+6-2466|着手|bắt tay vào
+6-2469|着重|chú trọng, nhấn mạnh
+6-2470|资本|vốn, tư bản
+6-2472|资深|thâm niên, kỳ cựu
+6-2473|姿态|tư thế, dáng điệu; thái độ
+6-2474|滋味|mùi vị, hương vị; cảm giác
+6-2475|滋长|nảy sinh, phát triển (thường xấu)
+6-2477|子弹|viên đạn
+6-2488|总和|tổng số, tổng cộng
+6-2491|走漏|để lộ, rò rỉ (tin tức)
+6-2493|揍|đánh, nện
+6-2496|组|nhóm, tổ
+6-2505|尊严|tôn nghiêm, phẩm giá
+6-2506|左右|khoảng; trái phải; chi phối
+6-2507|作弊|gian lận, quay cóp
+6-2508|做东|làm chủ xị, đãi khách
+6-2509|作废|hủy bỏ, mất hiệu lực
+6-2510|作风|tác phong, lề lối
+6-2512|座右铭|châm ngôn sống, câu răn mình
+6-2513|做主|làm chủ, tự quyết định
+7-7|有点|hơi, có chút
+7-17|上海||Shànghǎi
+7-29|春节||Chūnjié
+7-36|英语||Yīngyǔ
+7-38|中国人||Zhōngguórén
+7-44|这儿||zhèr
+7-46|要好|thân thiết; cầu tiến
+7-56|小孩子|trẻ con, trẻ nhỏ
+7-87|令人|khiến người ta, làm người ta
+7-103|大海|biển, biển cả
+7-131|好学|ham học, hiếu học
+7-149|说法|cách nói; quan điểm, ý kiến
+7-197|河内||Hénèi
+7-199|广东||Guǎngdōng
+7-217|落下||luòxià
+7-249|那儿||nàr
+7-255|不一会儿||bùyíhuìr
+7-309|粽子|bánh ú (bánh Tết Đoan Ngọ)
+7-310|光合作用|sự quang hợp
+7-313|提案||tí'àn
+7-348|中华民族||Zhōnghuá mínzú
+7-370|法语||Fǎyǔ
+7-371|广州||Guǎngzhōu
+7-373|日语||Rìyǔ
+7-399|联合国||Liánhéguó
+7-404|一路平安||yílùpíng'ān
+7-437|单词|từ đơn, từ vựng
+7-462|信用|uy tín, chữ tín; tín dụng
+7-488|圈子|giới, nhóm; vòng tròn
+7-506|挨饿||ái'è
+7-528|和蔼可亲||hé'ǎikěqīn
+7-535|显而易见||xiǎn'éryìjiàn
+7-546|毯子|chăn mỏng, tấm thảm
+7-562|发放|cấp phát, phát ra
+7-608|肚子饿||dùzi'è
+7-609|国际儿童节||guójì'értóngjié
+7-626|天安门广场||Tiān'ānmén Guǎngchǎng
+7-664|吸毒|hút chích, dùng ma túy
+7-671|电量|lượng pin, lượng điện
+7-676|伯父|bác trai (anh của bố)
+7-696|何必当初|biết thế này thì lúc đầu làm vậy để làm gì
+7-700|北京话||Běijīnghuà
+7-710|香港||Xiānggǎng
+7-719|清明节||Qīngmíngjié
+7-721|云南||Yúnnán
+7-736|可乐|coca, nước ngọt có ga
+7-761|坚韧不拔|kiên cường bền bỉ
+7-777|脚踏实地|làm việc thiết thực, chắc chắn
+7-788|难处||nánchu
+7-799|拿手好戏|sở trường, tiết mục tủ
+7-834|新疆||Xīnjiāng
+7-858|东南亚||Dōngnányà
+7-869|长江三峡||Chángjiāng Sānxiá
+7-872|西藏||Xīzàng
+7-913|露水|hạt sương, sương đêm
+7-915|邪恶||xié'è
+7-919|澳大利亚||Àodàlìyà
+7-920|同舟共济|cùng hội cùng thuyền, đồng lòng vượt khó
+7-943|在此期间|trong khoảng thời gian này
+7-948|同样地||tóngyàng de
+7-953|特别地||tèbié de

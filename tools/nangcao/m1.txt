@@ -4,7 +4,7 @@
 不要|đừng, không được
 不能|không thể
 父母|bố mẹ, cha mẹ
-有点|hơi, một chút
+有点|hơi, có chút
 这么|như thế này, như vậy
 这样|như thế này, như vậy
 房子|nhà, căn nhà
@@ -43,7 +43,7 @@
 从不|không bao giờ
 这儿|ở đây, chỗ này
 美好|tốt đẹp
-要好|thân thiết; muốn tốt hơn
+要好|thân thiết; cầu tiến
 送给|tặng cho
 才能|tài năng; mới có thể
 不可|không thể, không được
@@ -53,7 +53,7 @@
 南方|phương Nam, miền Nam
 什么时候|khi nào, lúc nào
 有意思|thú vị, hay
-小孩子|trẻ con, đứa bé
+小孩子|trẻ con, trẻ nhỏ
 停车|đỗ xe, dừng xe
 不用|không cần
 好好|tử tế, cẩn thận, hết lòng
@@ -84,7 +84,7 @@
 人体|cơ thể người
 行李|hành lý
 享有|được hưởng
-令人|khiến người ta
+令人|khiến người ta, làm người ta
 有道|có đạo lý, có lý
 大城市|thành phố lớn
 大会|đại hội
@@ -100,7 +100,7 @@
 心中|trong lòng
 市长|thị trưởng
 物价|vật giá, giá cả
-大海|biển cả
+大海|biển, biển cả
 含有|chứa, có chứa
 院子|cái sân
 好消息|tin tốt
@@ -128,7 +128,7 @@
 上下|trên dưới; lên xuống
 红灯|đèn đỏ
 远处|nơi xa, đằng xa
-好学|ham học
+好学|ham học, hiếu học
 画画|vẽ tranh
 发音|phát âm
 过后|sau đó, về sau
@@ -146,7 +146,7 @@
 屏幕|màn hình
 有害|có hại
 打破|đánh vỡ, phá vỡ
-说法|cách nói, lời giải thích
+说法|cách nói; quan điểm, ý kiến
 大声|lớn tiếng, to tiếng
 例子|ví dụ
 远方|phương xa
@@ -306,8 +306,8 @@
 钉子|cái đinh
 跌倒|ngã, té ngã
 穿衣服|mặc quần áo
-粽子|bánh chưng (bánh ú)
-光合作用|quang hợp
+粽子|bánh ú (bánh Tết Đoan Ngọ)
+光合作用|sự quang hợp
 化合物|hợp chất
 封建社会|xã hội phong kiến
 提案|đề án, đề xuất
@@ -434,7 +434,7 @@
 发出|phát ra
 咖啡店|quán cà phê
 上映|công chiếu
-单词|từ (vựng)
+单词|từ đơn, từ vựng
 途中|giữa đường
 发起|phát động, khởi xướng
 不必|không cần
@@ -459,7 +459,7 @@
 体育运动|thể thao
 行程|hành trình
 同岁|cùng tuổi
-信用|tín dụng, uy tín
+信用|uy tín, chữ tín; tín dụng
 鞋子|đôi giày
 好笑|buồn cười
 地面|mặt đất
@@ -485,7 +485,7 @@
 风平浪静|sóng yên gió lặng
 打造|chế tạo, xây dựng
 靶子|cái bia (để bắn)
-圈子|vòng; giới, nhóm
+圈子|giới, nhóm; vòng tròn
 预约|đặt trước, hẹn trước
 群体|tập thể, nhóm
 离不开|không thể rời xa
@@ -543,7 +543,7 @@
 不知所措|lúng túng không biết làm sao
 鲜花|hoa tươi
 暴躁|nóng nảy
-毯子|cái chăn, tấm thảm
+毯子|chăn mỏng, tấm thảm
 夸耀|khoe khoang
 气体|chất khí
 干啥|làm gì (khẩu ngữ)
@@ -559,7 +559,7 @@
 大人物|nhân vật lớn
 肖像画|tranh chân dung
 不值一提|không đáng nhắc tới
-发放|phát, cấp phát
+发放|cấp phát, phát ra
 难以|khó mà
 上演|công diễn
 战场|chiến trường
@@ -661,19 +661,19 @@
 挣钱|kiếm tiền
 全校|toàn trường
 街头|đầu phố, ngoài phố
-吸毒|hút chích ma túy
+吸毒|hút chích, dùng ma túy
 大年初一|mùng một Tết
 车票|vé xe
 北极熊|gấu Bắc Cực
 园丁|người làm vườn
 有利有弊|có lợi có hại
 分类|phân loại
-电量|lượng điện, pin
+电量|lượng pin, lượng điện
 憋得慌|bức bối khó chịu
 车窗|cửa xe
 地主|địa chủ
 过世|qua đời
-伯父|bác (anh của bố)
+伯父|bác trai (anh của bố)
 直说|nói thẳng
 疲惫不堪|mệt mỏi rã rời
 长久|lâu dài
@@ -693,7 +693,7 @@
 上衣|áo
 商家|nhà buôn, cửa hàng
 大肆宣传|tuyên truyền rầm rộ
-何必当初|hà tất lúc đầu (biết thế thì đã không)
+何必当初|biết thế này thì lúc đầu làm vậy để làm gì
 说清楚|nói rõ
 上坡|lên dốc
 南部|miền nam, phía nam
@@ -733,7 +733,7 @@
 相互|lẫn nhau
 持有|nắm giữ
 有限公司|công ty trách nhiệm hữu hạn
-可乐|nước cô-ca
+可乐|coca, nước ngọt có ga
 不光|không chỉ
 劳累|mệt nhọc
 段落|đoạn văn
@@ -758,7 +758,7 @@
 本地|bản địa, địa phương
 风声|tiếng gió; tin đồn
 雨声|tiếng mưa
-坚韧不拔|kiên cường bất khuất
+坚韧不拔|kiên cường bền bỉ
 折断|bẻ gãy
 暗中|ngấm ngầm, bí mật
 乌龟|con rùa
@@ -774,7 +774,7 @@
 救济金|tiền cứu trợ
 伤亡|thương vong
 啃书本|gặm sách, học gạo
-脚踏实地|chân đạp đất thực, làm việc thiết thực
+脚踏实地|làm việc thiết thực, chắc chắn
 填补|bù đắp, lấp đầy
 约定|hẹn ước, thỏa thuận
 藏书|sách sưu tầm
@@ -796,7 +796,7 @@
 热量|nhiệt lượng, calo
 劳动模范|chiến sĩ thi đua lao động
 长远|lâu dài
-拿手好戏|tiết mục sở trường
+拿手好戏|sở trường, tiết mục tủ
 红烧肉|thịt kho tàu
 揭开|vén lên, mở ra
 瓶盖|nắp chai
@@ -910,14 +910,14 @@
 沼泽地|vùng đầm lầy
 侦探小说|tiểu thuyết trinh thám
 查明|điều tra rõ
-露水|sương
+露水|hạt sương, sương đêm
 走亲戚|thăm họ hàng
 邪恶|tà ác
 正义感|ý thức chính nghĩa
 空姐|tiếp viên hàng không
 同龄|cùng lứa tuổi
 澳大利亚|nước Úc
-同舟共济|cùng hội cùng thuyền
+同舟共济|cùng hội cùng thuyền, đồng lòng vượt khó
 难关|cửa ải khó khăn
 自转|tự quay
 温差|chênh lệch nhiệt độ

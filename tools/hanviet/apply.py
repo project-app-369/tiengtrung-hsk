@@ -3,7 +3,7 @@
 Dùng (từ thư mục gốc repo): python3 tools/hanviet/apply.py
 Mỗi token trong file là `<chữ><âm>`. Âm của từ = âm của từng chữ Hán nối lại.
 """
-import json, glob, pathlib, unicodedata
+import json, glob, pathlib, re, unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 read = lambda f: {t[0]: unicodedata.normalize('NFC', t[1:]) for t in f.read_text(encoding='utf-8').split()}
 M = {}
@@ -20,7 +20,7 @@ hv = lambda c: M.get(c) or CM.get(c) or ''
 W = json.loads((ROOT / 'words.json').read_text(encoding='utf-8'))
 nw = 0
 for w in W:
-    new = ' '.join(x for x in (hv(c) for c in w[2] if '㐀' <= c <= '鿿') if x)
+    new = ' '.join(x for x in (hv(c) for c in re.sub(r'（.*?）', '', w[2]) if '㐀' <= c <= '鿿') if x)
     if new and new != w[4]: w[4] = new; nw += 1
 (ROOT / 'words.json').write_text('[\n' + ',\n'.join(json.dumps(w, ensure_ascii=False, separators=(',', ':')) for w in W) + '\n]', encoding='utf-8')
 print('chars changed', nc, 'comps changed', ncp, 'words changed', nw)
